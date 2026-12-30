@@ -49,7 +49,7 @@ Inner conflict | November 2024
 - Macbeth cannot say “[[Amen]]”`,quiz:`
 ? What does sleep stand for in the play? @M7b
 = Innocence and a peaceful conscience
-- Laziness and weakness
+- The laziness of Duncan’s servants
 - Death in battle
 - The power of the Witches
 > Once Macbeth has killed Duncan, neither of the couple can rest.

@@ -57,7 +57,7 @@ Settings | January 2019 (R)
 > The same symbol helps you to track Macbeth’s fall.
 ? Why are we not fooled by Macbeth? @M9a
 = His soliloquies and asides tell us what he thinks
-- The Witches explain the plot to us
+- The Witches come back to explain his plans to us
 - Duncan warns us about him
 - Banquo speaks directly to the audience
 > We know more than the other characters, which is dramatic irony.

@@ -49,13 +49,13 @@ Control | November 2025
 ? What picture does “Vaulting ambition” create? @M6a
 = Someone who leaps too far and falls
 - A treasure locked in a vault
-- A soldier climbing a wall
+- A soldier climbing over a castle wall
 - A king sitting on a high throne
 > Macbeth predicts his own downfall before he has done anything.
 ? What does the play suggest about ambition? @M6a
 = It is dangerous when it ignores right and wrong
 - It is always evil
-- It only affects men
+- It is a weakness that only affects men in power
 - It comes from the devil alone
 > Banquo and Malcolm have hopes too, but they do not murder for them.
 ? What is a tyrant? @M6b

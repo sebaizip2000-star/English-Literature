@@ -70,7 +70,7 @@ Whether the ending works | January 2023 (R)
 ? How does Shakespeare show that Scotland suffers? @M8c
 = It is personified as a wounded, bleeding body
 - It is compared to a sinking ship
-- It is described as an empty theatre
+- It is described as an empty theatre after a play
 - It is turned into a desert
 > “Bleed, bleed, poor country!”
 ? How does the play’s ending mirror its beginning? @M8a

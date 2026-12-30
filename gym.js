@@ -4,7 +4,7 @@ const Gym=(()=>{
 const GAP=[0,1,3,7,16,35], today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)], mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
 const st=id=>(Store.data.gym||{})[id], put=(id,ok)=>{const o=st(id),b=ok?Math.min(5,(o?.b||0)+1):1;Store.save('gym',{[id]:{b,d:today()+(ok?GAP[b]:0)}});};
-const words=t=>t.replace(/\*\*/g,'').replace(/ \/ /g,' ').split(/\s+/).filter(Boolean), norm=w=>w.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'').replace(/^'+|'+$/g,'').replace(/pp'd$/,'pped');
+const words=t=>t.replace(/\*\*/g,'').replace(/ \/ /g,' ').split(/\s+/).filter(Boolean), norm=w=>w.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'').replace(/^'+|'+$/g,'').replace(/pp'd$/,'pped');
 const wb=t=>inline(t).replace(/<b>(.+?)<\/b>/g,'<mark>$1</mark>'), clue=e=>words(e.plain).map(w=>{const m=w.match(/[A-Za-z0-9]/);return m?w.slice(0,m.index+1)+'<u>'+'_'.repeat(Math.max(1,w.slice(m.index+1).replace(/[^A-Za-z0-9]/g,'').length))+'</u>':w;}).join(' ');
 const who=e=>e.s?`${e.s}`:`${TEXTS[e.text].name}, ${TEXTS[e.text].by}: ${e.where}`;
 const sets=()=>[...Object.keys(BOOKS),...POEMS.map(p=>p[0])].map(id=>({id,L:BANK.filter(e=>e.text===id)})).filter(s=>s.L.length);
@@ -31,7 +31,7 @@ function round(app,id){
  const frame=(h,body)=>{app.innerHTML=`<div class="wrap gym run"><div class="grt"><button id="gx">Stop</button><div class="track"><i style="width:${done/total*100}%"></i></div><span>${name}</span></div><p class="cue">${h}</p>${body}</div>`;$('#gx').onclick=()=>home(app);scrollTo(0,0);};
  const next=(ok=true)=>{const s=q.shift();if(ok)done++;else q.splice(Math.min(3,q.length),0,{...s,again:true,hint:true});q.length?step():end();};
  const after=(ok,html)=>{$('#gf').innerHTML=`${html}<button class="main" id="gn">Next</button>`;$('#gn').onclick=()=>next(ok);$('#gn').focus({preventScroll:true});$('#gn').scrollIntoView({block:'nearest'});};
- const zoom=e=>`${e.z?`<p><b>Zoom in:</b> ${inline(e.z.replace(/^([^:]+):/,'“$1”:'))}</p>`:''}<p><b>Method:</b> ${inline(e.m)}</p>`, tags=e=>`<p class="gt">${[...e.chars,...e.themes.map(t=>THEMES[t])].map(t=>`<span>${t}</span>`).join('')}</p>`;
+ const zoom=e=>`${e.z?`<p><b>Zoom in:</b> ${inline(e.z.replace(/^([^:]+):/,'“$1”:'))}</p>`:''}<p><b>${e.text==='mice'?'Context':'Method'}:</b> ${inline(e.m)}</p>`, tags=e=>`<p class="gt">${[...e.chars,...e.themes.map(t=>THEMES[t])].map(t=>`<span>${t}</span>`).join('')}</p>`;
  const step=()=>{const s=q[0],e=s.e;
   if(s.k==='meet'){ frame('New quote. Say it out loud once',`<blockquote>“${wb(e.t)}”</blockquote><p class="gw">${who(e)}</p><div class="gp"><b>It proves that…</b><p>${inline(e.p)}</p></div>${zoom(e)}${tags(e)}<div class="ctl"><button class="main" id="gn">Got it, hide it</button></div>`); $('#gn').onclick=()=>next(); $('#gn').focus({preventScroll:true}); }
   else if(s.k==='fill'){ // tap the missing key words into place

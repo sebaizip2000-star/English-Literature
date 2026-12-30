@@ -60,7 +60,7 @@ Masculinity | November 2021
 - Jacobean wives were expected to [[obey]]`,quiz:`
 ? Why does Lady Macbeth call on spirits? @M3a
 = To take away her pity so that she can be cruel
-- To find out whether Macbeth will be king
+- To find out whether her husband will really become king
 - To protect Macbeth in the next battle
 - To make Duncan fall asleep
 > She has to ask for cruelty, which suggests that it does not come naturally.
@@ -73,7 +73,7 @@ Masculinity | November 2021
 ? What changes in the marriage after Duncan’s murder? @M3b
 = Macbeth starts to act without telling her
 - She refuses to speak to him again
-- They plan every murder together
+- They begin to plan every murder together
 - He sends her away to England
 > He keeps the plan to kill Banquo from her.
 ? What does Macduff add to the play’s ideas about men? @M3c

@@ -81,7 +81,7 @@ Use one of these in every essay. They are easy marks for form, which many answer
 ? Why might the play have pleased James I? @M1b
 = It shows witches as evil and a king’s killer being punished
 - It shows that Scotland should be ruled from England
-- It shows a king defeating witches in battle
+- It shows a Scottish king defeating the witches in battle
 - It is a comedy about his own childhood
 > James had written about witches and had survived the Gunpowder Plot.
 ? How is the murder of Duncan staged? @M1c

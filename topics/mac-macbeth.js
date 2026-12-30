@@ -60,12 +60,12 @@ Characters who influence him | November 2021
 = Fear that Banquo’s children will take the crown
 - An order from Lady Macbeth
 - Anger about the battle in Act 1
-- A direct instruction from the Witches
+- A direct instruction from the Witches to kill him
 > The Witches said that Banquo’s descendants would be kings.
 ? What is the best argument that Macbeth is responsible for his own fall? @M2b
 = Banquo hears the Witches too, but he does not kill anyone
 - The Witches order him to murder Duncan
-- Lady Macbeth carries out the murder for him
+- Lady Macbeth carries out the murder of Duncan for him
 - Duncan treats him badly before the murder
 > Comparing him with Banquo shows that he had a choice.
 ? How does Macbeth react to his wife’s death? @M2a

@@ -61,7 +61,7 @@ A character you respect, admire or feel sorry for | January 2022, June 2023 (R),
 = A character who shows up another by contrast
 - A character who dies in the first act
 - A character who tricks the audience
-- A character who tells the story
+- A character who tells the story to the audience
 > Banquo is Macbeth’s foil because he resists the same temptation.
 ? What makes Banquo less than perfect? @M5a
 = He suspects Macbeth but tells nobody

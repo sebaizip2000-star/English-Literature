@@ -55,7 +55,7 @@ The prophecies | June 2025 (R)
 ? What is equivocation? @M4a
 = Saying something true in a way that misleads
 - Telling a lie to protect someone
-- Speaking your thoughts alone on stage
+- Speaking your private thoughts aloud when alone
 - Repeating the same word for effect
 > The Witches’ second set of prophecies are the best examples.
 ? How does Macduff get round the prophecy? @M4a
@@ -74,7 +74,7 @@ The prophecies | June 2025 (R)
 = Killing the king has broken the natural order
 - The Witches are pleased with Macbeth
 - Scotland is about to be invaded
-- Macbeth can now control the weather
+- Macbeth now has the power to control the weather
 > The king was seen as God’s choice, so nature itself reacts.
 ? What does “Fair is foul” prepare us for? @M4a
 = A world where appearances cannot be trusted
