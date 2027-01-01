@@ -62,13 +62,13 @@ const EMERGENCY=[
  from:[['mac-witches',['witches','fate']],['mac-ambition',['ambition']]]},
 {id:'pairs',name:'Comparing two poems',why:'Writing about one poem only keeps you in Level 2.',
  need:`- Both poems in **every** paragraph.
-- Learn the **pairs**, so that you do not have to choose in the exam.`,
+- Learn the [**pairs**](#pairs), so that you do not have to choose in the exam.`,
  lose:`- Do not compare what a poem does **not** have.
 - No facts about the poets’ lives.`,
  from:[['comparing',['how','choose']]]},
 {id:'four-poems',name:'Four poems that go a long way',why:'War Photographer, Blessing, Piano and Poem at Thirty-Nine cover suffering, moments, memory and parents.',
  need:`- Learn these four first if you have very little time. Then add Sonnet 116 and Remember for love.
-- For each one, know the **story**, three quotes and one point on **form**.`,
+- For each one, know the **story**, three quotes and one point on **form**. They make two pages: [War Photographer and Blessing](#pair-war-blessing), and [Piano and Poem at Thirty-Nine](#pair-piano-nine).`,
  lose:`- The question may name a poem that you have not revised. Read through **all 16** at least once.`,
  from:[['war',['language']],['blessing',['language']],['piano',['form']]]},
 {id:'new-poem',name:'The unseen poem',why:'It is the first thing on the paper, and it needs no learning, only a method.',

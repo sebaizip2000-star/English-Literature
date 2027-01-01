@@ -54,7 +54,7 @@ Put **both poems in every paragraph**. Start with the idea that they share, give
 M. Only one poem: you cannot get above **Level 2**
 M. Two separate essays with a comparison at the end
 M. The poet’s **life story**. There are no marks for it
-M. A poor choice of second poem. Learn [the pairs](#comparing-learn) before the exam
+M. A poor choice of second poem. Learn [the pairs](#pairs) before the exam
 @src r1-26 r1-25
 !!!
 
@@ -106,7 +106,7 @@ M. Context in one block at the start
 # One shape for every essay
 @steps The same five steps each time <<
 Introduction | Learn one for each book and change only the theme or character ([see them](#plans)). Then **answer** the question.
-Main paragraphs | Four. Each one starts with an **idea**.
+Main paragraphs | Four. Each one starts with an **idea**. For a theme, use four [paragraphs that you already know](#plans) and change the first sentence.
 Evidence | Short quotes, inside your own sentences.
 Explain | Why it matters: the effect, the context or the comparison.
 Conclusion | One or two sentences: your **final judgement**, and not a list.
@@ -131,9 +131,10 @@ Reading a quote again and again feels useful, but it fades quickly. **Trying to 
 ### In what order?
 @steps If you do not have long <<
 1 Events | The story of each text. No quote helps if you do not know when it happens.
-2 Core quotes | The gym teaches the most useful ones first. About forty for each book cover every essay plan.
-3 Poem pairs | One best partner for every poem.
-4 Plans | Choose an [essay plan](#plans) and learn it one paragraph at a time.
-5 Timed answers | One full essay for each question type.
+2 Characters | Every character answers the same four questions. Learn them from [the map](#plans), one paragraph at a time.
+3 Quotes | The [gym](#gym) teaches the “Use first” quote of every paragraph before the others.
+4 Themes | They are made from the same paragraphs, so this step is quick.
+5 Poem pairs | One page for [each pair](#pairs), always with the same four points.
+6 Timed answers | One full essay for each question type.
 >>
 `;

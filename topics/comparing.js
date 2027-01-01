@@ -42,13 +42,13 @@ Examiners say that choosing badly makes the question much harder. Learn this tab
 | **Identity or culture** | Half-caste + Search For My Tongue |
 | **Power** | The Tyger + La Belle Dame |
 | **Telling a story, or control** | My Last Duchess + La Belle Dame |
-| **Strong opinions** | Prayer Before Birth + Half-caste |
+| **Strong opinions** | Half-caste + Search For My Tongue |
 | **Advice or the future** | If— + Prayer Before Birth |
-| **A moment in time** | Blessing + Half-past Two |
+| **A moment in time** | Half-past Two + Hide and Seek |
 ### How to check your choice
 Ask yourself: can I say **three** things that they share, and is one of them about **form**? If not, choose another poem.
 !!! Learn the poems in pairs
-The table uses every poem at least once. If you know the pairs, you can answer nearly any question.
+The table uses every poem at least once. Each pair has [a page of its own](#pairs), with four points and the quotes for both poems.
 !!!`,recap:`
 # The question
 - 30 marks, about [[40]] minutes

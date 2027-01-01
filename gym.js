@@ -7,8 +7,8 @@ const st=id=>(Store.data.gym||{})[id], put=(id,ok)=>{const o=st(id),b=ok?Math.mi
 const words=t=>t.replace(/\*\*/g,'').replace(/ \/ /g,' ').split(/\s+/).filter(Boolean), norm=w=>w.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']/g,'').replace(/^'+|'+$/g,'').replace(/pp'd$/,'pped');
 const wb=t=>inline(t).replace(/<b>(.+?)<\/b>/g,'<mark>$1</mark>'), clue=e=>words(e.plain).map(w=>{const m=w.match(/[A-Za-z0-9]/);return m?w.slice(0,m.index+1)+'<u>'+'_'.repeat(Math.max(1,w.slice(m.index+1).replace(/[^A-Za-z0-9]/g,'').length))+'</u>':w;}).join(' ');
 const who=e=>e.s?`${e.s}`:`${TEXTS[e.text].name}, ${TEXTS[e.text].by}: ${e.where}`;
-const isBook=e=>TEXTS[e.text].book, used=e=>Plans.uses[e.id]||[], pickOf=id=>id.includes('/')?Plans.quotesOf(id):BANK.filter(e=>e.text===id).sort((a,b)=>used(b).length-used(a).length);
-const sets=()=>[...Object.keys(BOOKS),...POEMS.map(p=>p[0])].map(id=>({id,L:BANK.filter(e=>e.text===id)})).filter(s=>s.L.length);
+const isBook=e=>TEXTS[e.text].book, used=e=>Plans.uses[e.id]||[], pickOf=id=>id.includes('/')||BOOKS[id]?Plans.quotesOf(id):BANK.filter(e=>e.text===id);
+const sets=()=>[...Object.keys(BOOKS),...POEMS.map(p=>p[0])].map(id=>({id,L:pickOf(id)})).filter(s=>s.L.length);
 const due=L=>L.filter(e=>{const s=st(e.id);return s&&s.d<=today();}), fresh=L=>[...L.filter(e=>!st(e.id)&&e.core),...L.filter(e=>!st(e.id)&&!e.core)], solid=L=>L.filter(e=>(st(e.id)?.b||0)>=3).length;
 const meter=L=>{const n=[0,0,0];L.forEach(e=>{const b=st(e.id)?.b||0;n[b>=3?0:b?1:2]++;});return `<span class="gm" role="img" aria-label="${n[0]} known well, ${n[1]} being learnt, ${n[2]} new"><i class="a" style="width:${n[0]/L.length*100}%"></i><i class="b" style="width:${n[1]/L.length*100}%"></i></span>`;};
 const say=()=>!!Store.data.prefs.sayit;
@@ -19,12 +19,12 @@ function home(app){
  <div class="wrap gym"><ol class="chain"><li><b>Meet</b> four quotes</li><li><b>Fill</b> the key words</li><li><b>Recall</b> the whole quote</li><li><b>Place</b> it: which point, which essay</li></ol>
  <h2>Books and plays</h2><p class="gn">You need these from memory. Start with one book, and do one round a day.</p><div class="gl">${S.filter(s=>TEXTS[s.id].book).map(row).join('')}</div>
  <h2>Anthology poems</h2><p class="gn">You are given a clean copy of the poems in the exam. Practise these so that you know which words to choose and what to say about them.</p><div class="gl">${S.filter(s=>!TEXTS[s.id].book).map(row).join('')}</div>
- <details class="how"><summary>How it decides what to show you</summary><p>A quote you remember comes back after 1 day, then 3, 7, 16 and 35. If you miss it, it comes back in the same round and again the next time you practise. The quotes that appear in the most essay plans come first. To learn the quotes for one essay only, open its plan and choose Test.</p></details></div>`;
+ <details class="how"><summary>How it decides what to show you</summary><p>A quote you remember comes back after 1 day, then 3, 7, 16 and 35. If you miss it, it comes back in the same round and again the next time you practise. For the books and plays, the “Use first” quote of every paragraph comes first. To learn the quotes for one essay only, open that essay and choose Test.</p></details></div>`;
  $$('.gs').forEach(b=>b.onclick=()=>round(app,b.dataset.t)); if($('#gd')) $('#gd').onclick=()=>round(app,'');
 }
 // One round: steps are {k:'meet'|'fill'|'recall'|'which'|'use', e}. Missed steps go back into the queue.
 function round(app,id){
- const ess=id.includes('/')?Plans.ps[id]:null, tid=id.split('/')[0], L=id?pickOf(id):BANK, D=mix(due(L)).slice(0,id?6:12), N=id&&D.length<6?(TEXTS[tid].book?L.filter(e=>!st(e.id)):fresh(L)).slice(0,4):[], name=ess?ess.name:id?TEXTS[id].name:'Today’s review', P=N.filter(isBook), R=D.filter(isBook);
+ const ess=id.includes('/')?Plans.ps[id]:null, tid=id.split('/')[0], L=id?pickOf(id):BANK, D=mix(due(L)).slice(0,id?6:12), N=id&&D.length<6?(TEXTS[tid].book?L.filter(e=>!st(e.id)):fresh(L)).slice(0,4):[], name=ess?ess.name:id?TEXTS[id].name:'Today’s review', P=N.filter(e=>used(e).length), R=D.filter(e=>used(e).length);
  let q=[], total, done=0, miss=new Set(), seen=[...N,...D];
  if(!seen.length){ seen=mix(L.filter(e=>st(e.id))).sort((a,b)=>st(a.id).b-st(b.id).b).slice(0,6); q=mix(seen).map(e=>({k:'recall',e,extra:true})); }
  else { for(let i=0;i<N.length;i+=2){const p=N.slice(i,i+2);q.push(...p.map(e=>({k:'meet',e})),...p.map(e=>({k:'fill',e})));} q.push(...mix(N).map(e=>({k:'recall',e,hint:true})),...D.map(e=>({k:'recall',e})),...mix(N).map(e=>({k:isBook(e)?'point':'which',e})),...mix(P).map(e=>({k:'essay',e})),...mix(R).slice(0,4).map((e,i)=>({k:i%2?'essay':'point',e}))); }
@@ -33,10 +33,10 @@ function round(app,id){
  const next=(ok=true)=>{const s=q.shift();if(ok)done++;else q.splice(Math.min(3,q.length),0,{...s,again:true,hint:true});q.length?step():end();};
  const leave=()=>{if(ess)location.hash=Plans.url(ess);else if(location.hash!=='#gym')location.hash='gym';else home(app);};
  const after=(ok,html)=>{$('#gf').innerHTML=`${html}<button class="main" id="gn">Next</button>`;$('#gn').onclick=()=>next(ok);$('#gn').focus({preventScroll:true});$('#gn').scrollIntoView({block:'nearest'});};
- const fits=e=>isBook(e)?`<div class="fits"><b>Use it to prove:</b><ul>${used(e).map(u=>`<li><a href="#${Plans.url(u.p)}-${u.i+1}">${u.p.name}</a>: ${u.p.paras[u.i].point}</li>`).join('')}</ul></div>`:'';
+ const fits=e=>isBook(e)?`<div class="fits"><b>Use it to prove:</b><ul>${used(e).map(u=>`<li><a href="#${Plans.url(u.p)}-${u.i+1}">${u.p.name}</a>: ${u.p.kind==='c'?u.p.paras[u.i].point:`paragraph ${u.i+1}`}</li>`).join('')}</ul></div>`:'';
  const zoom=e=>e.text==='mice'?`<p><b>Link:</b> ${inline(e.l)}</p><p><b>Context:</b> ${inline(e.m)}</p>`:`${e.z?`<p><b>Zoom in:</b> ${inline(e.z.replace(/^([^:]+):/,'“$1”:'))}</p>`:''}<p><b>Method:</b> ${inline(e.m)}</p>`, tags=e=>`<p class="gt">${[...e.chars,...e.themes.map(t=>THEMES[t])].map(t=>`<span>${t}</span>`).join('')}</p>`;
  const step=()=>{const s=q[0],e=s.e;
-  if(s.k==='meet'){ frame('New quote. Say it out loud once',`<blockquote>“${wb(e.t)}”</blockquote><p class="gw">${who(e)}</p><div class="gp"><b>It proves that…</b><p>${inline(e.p)}</p></div>${zoom(e)}${isBook(e)?fits(e):tags(e)}<div class="ctl"><button class="main" id="gn">Got it, hide it</button></div>`); $('#gn').onclick=()=>next(); $('#gn').focus({preventScroll:true}); }
+  if(s.k==='meet'){ frame('New quote. Say it out loud once',`<blockquote>“${wb(e.t)}”</blockquote><p class="gw">${who(e)}</p><div class="gp"><b>It proves that…</b><p>${inline(e.p)}</p></div>${zoom(e)}${used(e).length?fits(e):tags(e)}<div class="ctl"><button class="main" id="gn">Got it, hide it</button></div>`); $('#gn').onclick=()=>next(); $('#gn').focus({preventScroll:true}); }
   else if(s.k==='fill'){ // tap the missing key words into place
    const W=words(e.t.replace(/\*\*(.+?)\*\*/g,(m,x)=>x.split(' ').map(w=>w==='/'?w:'§'+w).join(' '))), gaps=W.map((w,i)=>[w,i]).filter(([w])=>w[0]==='§').map(([w,i])=>[w.slice(1),i]), used=new Set(gaps.map(g=>norm(g[0])));
    const other=mix([...new Set(L.filter(x=>x!==e&&x.text===e.text).flatMap(x=>words(x.plain)).map(w=>w.replace(/[^\w’'-]/g,'')).filter(w=>w.length>3&&!used.has(norm(w))))]).slice(0,Math.max(2,5-gaps.length)); let at=0, slips=0;
@@ -54,7 +54,7 @@ function round(app,id){
     const got=$('#gi').value.trim(); if(!got) return; const {n,html}=diff(e.plain,got), W=words(e.plain).length, ok=n===W, near=!ok&&n/W>=.7; lock(); mark(ok||near&&W>4);
     after(ok||near&&W>4,`<p class="why"><span class="${ok||near?'good':'miss'}">${ok?'Word perfect.':near?'Nearly.':'Not yet.'}</span> ${ok?'':'The words you missed are underlined.'}</p>${ok?full:`<blockquote>“${html}”</blockquote>${zoom(e)}`}`);}; }
   else if(s.k==='point'){ const c=used(e), u=c.find(x=>x.p===ess)||mix(c)[0], a=u.p;
-   frame('Which point does it prove?',`<p class="gw">You are writing about <b>${a.name}</b>. Which paragraph would you put this quote in?</p><blockquote>“${e.plain.replace(/ \/ /g,' ')}”</blockquote><div class="opts">${a.paras.map((x,i)=>`<button data-i="${i}">${x.point}</button>`).join('')}</div><div id="gf" aria-live="polite"></div>`);
+   frame('Which point does it prove?',`<p class="gw">You are writing about <b>${a.name}</b>. Which paragraph would you put this quote in?</p><blockquote>“${e.plain.replace(/ \/ /g,' ')}”</blockquote><div class="opts">${a.paras.map((x,i)=>`<button data-i="${i}"><small>${a.kind==='c'?x.ask:x.char.name}</small>${x.point}</button>`).join('')}</div><div id="gf" aria-live="polite"></div>`);
    $('.opts').onclick=ev=>{const b=ev.target.closest('button');if(!b||b.disabled)return;const ok=+b.dataset.i===u.i;$$('.opts button').forEach(x=>{x.disabled=true;if(+x.dataset.i===u.i)x.classList.add('right');});if(!ok)b.classList.add('wrong');after(ok,`<p class="why"><span class="${ok?'good':'miss'}">${ok?'Yes.':'Not this one.'}</span> ${inline(u.x)}</p>`);}; }
   else if(s.k==='essay'){ const c=used(e), u=mix(c)[0], no=mix(Object.values(Plans.ps).filter(p=>p.book===e.text&&!c.some(x=>x.p===p)&&!e.chars.includes(p.name))).slice(0,3), O=mix([u.p,...no]);
    frame('Which essay would you use it in?',`<blockquote>“${e.plain.replace(/ \/ /g,' ')}”</blockquote><p class="gw">${who(e)}</p><div class="opts">${O.map(p=>`<button data-i="${p.key}">${p.name}</button>`).join('')}</div><div id="gf" aria-live="polite"></div>`);

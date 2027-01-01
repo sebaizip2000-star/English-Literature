@@ -1417,11 +1417,11 @@ z slab: a cold, hard surface for a body. She is treated as an object even in dea
 
 = ins-amused | inspector | Act Three | young,blame
 t as **amused** as we are
-s Mr Birling: sure that Sheila and Eric will soon laugh about it
-c Mr Birling
-p Birling has learnt nothing at all.
+s Mrs Birling: sure that Sheila and Eric will soon laugh about it
+c Mrs Birling
+p Mrs Birling has learnt nothing at all.
 m Dramatic irony: the telephone rings moments later.
-z amused: a girl may be dead, and he thinks that it is a joke.
+z amused: a girl may be dead, and she thinks that it is a joke.
 
 = ins-way | inspector | The last lines | time,duty
 t a **police inspector** is on his way here
@@ -1454,6 +1454,716 @@ c Gerald,Mr Birling
 p The family look respectable, and every one of them is hiding something.
 m Dramatic irony: a joke at dinner turns out to be completely wrong.
 z well-behaved: a phrase for children. It is about manners, and not about being good.
+= ins-go | inspector | Act One | klass,power
+t so she **had to go**
+s Mr Birling: on sacking Eva
+c Mr Birling,Eva Smith
+p Birling sacks a good worker because she dared to speak up.
+m Simple, final phrasing: he makes his own choice sound like a rule that nobody could change.
+z had: nobody forced him to do it. He is hiding behind the word.
+= ins-accept | inspector | Act One | blame,duty
+t I can’t **accept any responsibility**
+s Mr Birling: to the Inspector
+c Mr Birling
+p Birling denies his guilt before he has even thought about it.
+m Formal, legal tone: he talks like a company answering a complaint.
+z any: he will not take even a small share, although he began the whole chain.
+= ins-thousands | inspector | Act Three | blame,klass
+t I’d give **thousands**
+s Mr Birling: to the Inspector
+c Mr Birling
+p Birling thinks that guilt is a bill that he can pay.
+m Irony: he refused Eva a few shillings, and now he offers a fortune when it cannot help her.
+z thousands: money is the only language he knows, even when he is upset.
+= ins-joke | inspector | Act Three | young,blame
+t they **can’t even take a joke**
+s Mr Birling: about Sheila and Eric
+c Mr Birling,Sheila,Eric
+p Birling turns a girl’s suffering into a joke as soon as he feels safe.
+m Dramatic irony: the telephone rings as he is saying it.
+z joke: the lesson of the whole evening has shrunk to one careless word.
+= ins-deserving | inspector | Act Two | klass,power
+t **deserving** cases
+s Mrs Birling: about her charity
+c Mrs Birling,Eva Smith
+p Help for the poor depends on whether rich people approve of them.
+m Judgemental adjective: she sounds like a judge, and the poor are on trial.
+z cases: files on a desk, and not women who are hungry.
+= ins-door | inspector | Act Two | klass,blame
+t you **slammed the door** in her face
+s The Inspector: to Mrs Birling
+c Mrs Birling,The Inspector,Eva Smith
+p Mrs Birling was Eva’s last hope, and she refused her.
+m Violent metaphor: a polite committee meeting is shown to be an act of cruelty.
+z slammed: it was done with force. She enjoyed having the power to say no.
+= ins-givein | inspector | Act Three | blame,repute
+t the only one who **didn’t give in** to him
+s Mrs Birling: after the Inspector has gone
+c Mrs Birling
+p Mrs Birling is proud of the very thing that she should be ashamed of.
+m Irony: she boasts that she learnt nothing, and she thinks that it is a victory.
+z only: she separates herself even from her own family, so that she can be above them.
+= ins-beauty | inspector | Act One | young,klass
+t isn’t it a **beauty**?
+s Sheila: showing her mother the ring
+c Sheila,Gerald
+p At first Sheila’s whole world is made of expensive, pretty things.
+m Excited, childish tone: she says it to her “mummy”, like a little girl with a toy.
+z beauty: she judges by how things look. Later, a girl’s beauty makes her cruel.
+= ins-temper | inspector | Act One | klass,blame
+t I was in a **furious temper**
+s Sheila: about the day at Milwards
+c Sheila,Eva Smith
+p A rich girl’s bad mood was enough to ruin a poor girl’s life.
+m Strong adjective: the anger is enormous and the reason is tiny.
+z temper: a word for a spoilt child. Nobody had ever told her no.
+= ins-power | inspector | Act One | power,klass
+t you used the **power you had**
+s The Inspector: to Sheila
+c Sheila,The Inspector,Eva Smith
+p Money gives Sheila power over working people, even when she does not notice it.
+m Direct address: he makes her look at what she did, without raising his voice.
+z power: a serious word for shopping. He shows her that spending money is never harmless.
+= ins-respons | inspector | Act One | blame,duty
+t So I’m **really responsible**?
+s Sheila: to the Inspector
+c Sheila
+p Sheila says the word that her father refuses to say.
+m Structure: her father has just refused any responsibility, so the two reactions are side by side.
+z responsible: the key word of the play, and she is the first of the family to use it about herself.
+= ins-fault | inspector | Act One | blame,young
+t It was **my own fault**
+s Sheila: about Eva’s dismissal
+c Sheila
+p Sheila blames herself, and she does not look for an excuse.
+m Short, honest sentence: compare it with her parents’ long explanations.
+z own: she takes all of it. Nobody else is offered a share.
+= ins-frightens | inspector | Act Three | young,duty
+t it **frightens me** the way you talk
+s Sheila: to her parents
+c Sheila
+p Sheila now sees that the danger is her parents’ attitude, and not the Inspector.
+m Reversal: in Act One she admired this family, and now it alarms her.
+z frightens: people who will not learn will do the same thing again.
+= ins-think | inspector | Act Three | young,love
+t It’s too soon. **I must think.**
+s Sheila: when Gerald offers the ring again
+c Sheila,Gerald
+p Sheila can no longer go back to being told what to do.
+m Short sentences and a pause: she refuses the easy ending that the family want.
+z think: in Act One she only wanted to be admired. Now she uses her own mind.
+= ins-animal | inspector | Act Three | klass,men,violence
+t as if she was **an animal**, a thing
+s The Inspector: to Eric
+c Eric,The Inspector,Eva Smith
+p Eric treated Eva as something to use, and not as a person.
+m Simile that gets worse: an animal can at least feel, and a thing cannot.
+z thing: the lowest word he can find. It is how this society sees poor women.
+= ins-hellish | inspector | Act Three | blame
+t that’s the **hellish thing**
+s Eric: on not remembering what he did
+c Eric
+p Eric is horrified by himself, and not by being found out.
+m Strong adjective and broken speech: he can hardly finish his sentences.
+z hellish: he feels that he belongs in hell, so his conscience works better than his parents’.
+= ins-helped | inspector | Act Three | blame,duty
+t we all **helped to kill her**
+s Eric: to the whole family
+c Eric,Eva Smith
+p Eric makes the whole family share the guilt, including himself.
+m Echo: he repeats the Inspector’s accusation after the Inspector has gone.
+z all: he will not let anybody escape, and he does not leave himself out.
+= ins-ourinsp | inspector | Act Three | duty,young
+t He was **our police inspector** all right
+s Eric: when the others call him a fake
+c Eric,The Inspector
+p Eric understands that the lesson is true, whoever taught it.
+m Contrast with his parents, who spend the same scene checking the man’s identity.
+z our: he came for them, and Eric accepts it.
+= ins-wellbred | inspector | Act One, stage directions | klass,looks
+t the easy **well-bred** young man-about-town
+s Priestley’s first description of Gerald
+c Gerald
+p Gerald has the confidence that comes from being born at the top.
+m Stage direction: each word sounds pleasant, so we are fooled by him as well.
+z easy: life has always been easy for him, and so has getting away with things.
+= ins-citizens | inspector | Act One | klass,repute
+t **respectable citizens** and not criminals
+s Gerald: to the Inspector
+c Gerald
+p Gerald believes that rich people cannot be guilty.
+m Contrast between two groups: the play goes on to prove that they can be the same people.
+z respectable: it is about how you look to others, and not about what you do.
+= ins-felt | inspector | Act Two | love,men
+t I **didn’t feel** about her as she felt about me
+s Gerald: about Daisy Renton
+c Gerald,Eva Smith
+p Gerald knew that Eva loved him, and he let it carry on.
+m Careful, balanced sentence: he admits it politely, and avoids the word “used”.
+z feel: she gave him real love. He gave her somewhere to stay.
+= ins-suicide | inspector | Act One | blame,repute
+t I don’t come into **this suicide business**
+s Gerald: to Sheila
+c Gerald
+p Gerald’s first thought is to protect himself.
+m Dismissive noun: a death is only a piece of “business” that might cause trouble.
+z business: he talks about her exactly as Mr Birling does.
+= ins-properly | inspector | Act Two | blame,loss
+t taken it in **properly**
+s Gerald: realising that she is dead
+c Gerald
+p For a moment Gerald’s grief is real.
+m Interrupted speech: his smooth manner breaks for the first time.
+z properly: it has taken him this long. He heard the news much earlier.
+= ins-whatgirl | inspector | Act Three | blame,klass
+t **What girl?**
+s Gerald: to Eric, near the end
+c Gerald,Eva Smith
+p Gerald argues Eva out of existence so that he can feel innocent.
+m Two-word question: he is pleased with his own cleverness.
+z girl: he kept her for a whole summer, and now she is only part of an argument.
+= ins-else | inspector | Act One | klass,power
+t You **couldn’t have done** anything else
+s Gerald: to Mr Birling, about sacking Eva
+c Gerald,Mr Birling
+p Gerald agrees with Mr Birling’s values from the beginning.
+m Certain tone: he supports an employer without asking one question about the girl.
+z else: he cannot imagine another way to treat workers, and that is the problem.
+= ins-massive | inspector | Act One, stage directions | power,looks
+t **massiveness**, solidity and **purposefulness**
+s Priestley’s first description of the Inspector
+c The Inspector
+p The Inspector has a moral strength that money cannot buy.
+m Three abstract nouns: he is described as a force more than as a man.
+z solidity: the Birlings’ world is about to fall apart, and he is the only solid thing in it.
+= ins-takeit | inspector | Act One | klass,duty
+t better to **ask for the earth** than to **take it**
+s The Inspector: to Mr Birling
+c The Inspector,Mr Birling
+p The real thieves are the rich, and not the workers who want more pay.
+m Reversal: he turns Birling’s own phrase against him.
+z take: a word for stealing, said calmly to a man who thinks that he is respectable.
+= ins-privileges | inspector | Act Two | duty,klass
+t **responsibilities** as well as **privileges**
+s The Inspector: to Mr Birling
+c The Inspector,Mr Birling
+p Power is only acceptable if it is used to look after people.
+m Balanced phrase: he puts the word that Birling forgets before the word that he enjoys.
+z responsibilities: it comes first in the line, because it should come first in life.
+= ins-pennies | inspector | Act One | klass,suffer
+t **counting their pennies**
+s The Inspector: about girls like Eva
+c The Inspector,Eva Smith
+p Thousands of women lived one wage away from starving.
+m Everyday detail: one small picture of poverty inside a room full of champagne glasses.
+z pennies: Mr Birling measures money in thousands, and they measure it in pennies.
+= ins-share | inspector | Act Two | blame,duty
+t we’ll have to **share our guilt**
+s The Inspector: to Sheila and Gerald
+c The Inspector
+p Guilt belongs to everybody in a society that allows this to happen.
+m Inclusive pronoun: “we” joins the rich people on stage with everybody who is watching.
+z share: these people share nothing with the poor, so guilt is where they have to begin.
+= ins-each | inspector | Act Three | blame,duty
+t **each of you** helped to kill her
+s The Inspector: before he leaves
+c The Inspector,Eva Smith
+p No single person killed Eva, and nobody in the room is innocent.
+m Direct accusation: it is the verdict at the end of the trial.
+z each: he separates them, so that nobody can hide behind the others.
+= ins-kid | inspector | Act Three | klass,young
+t she treated me as if I were **a kid**
+s Eric: about Eva
+c Eva Smith,Eric
+p Eva behaves like the adult, and the rich man behaves like a child.
+m Role reversal: the person with no power is the one who shows responsibility.
+z kid: he has money, schooling and age on his side, and she still has to look after him.
+= mice-quick | mice | Section 1 | power
+t **small and quick**
+s The first description of George
+c George
+p George survives by being clever, because he has nothing else.
+l Lennie is described as his opposite, so each of them has what the other needs.
+m Men competed for every job, so a worker had to stay alert to survive.
+z quick: in mind as well as body. He has to think for two people.
+= mice-eleven | mice | Section 3 | dream,suffer
+t **eleven hours** a day
+s George: about the work that they would leave behind
+c George
+p Ranch work wears men out and gives them nothing that lasts.
+l He compares it with the farm, where they would keep what they grew.
+m Ranch hands did long days of heavy work for about fifty dollars a month.
+z eleven: an exact number. He has counted every one of those hours.
+= mice-brush | mice | Sections 1 and 6 | friend,duty
+t **hide in the brush**
+s George: to Lennie, in case there is trouble
+c George,Lennie
+p George plans for disaster because he knows how the world treats Lennie.
+l Lennie does exactly this in Section 6, and George knows where to find him.
+m In Weed the two of them had already had to run from a mob.
+z hide: a man like Lennie is only safe when nobody can see him.
+= mice-never | mice | Section 5 | dream,loss
+t **we’d never do her**
+s George: to Candy, beside the body
+c George,Candy
+p George has always known, deep down, that the dream was impossible.
+l Crooks said the same thing in Section 4, and George now sounds like him.
+m In the Depression very few workers ever saved enough to buy land.
+z never: one word ends the hope that began in Section 1.
+= mice-forgot | mice | Section 1 | prej
+t **I forgot**
+s Lennie: to George
+c Lennie
+p Lennie cannot follow the rules of an adult world.
+l He also forgets George’s warning about Curley’s wife, and that costs him his life.
+m Learning disabilities were not understood, so people simply called him crazy.
+z forgot: he says it like a child who expects to be told off.
+= mice-baby | mice | Section 5 | prej,friend
+t like a **big baby**
+s Curley’s wife: to Lennie
+c Lennie,Curley’s wife
+p People see that Lennie is innocent, but they do not see that he is dangerous.
+l She says it kindly, minutes before he kills her.
+m Without any medical understanding, people treated a disabled man either as a baby or as a monster.
+z baby: helpless. Someone should be looking after him.
+= mice-bleated | mice | Section 3 | violence,animal
+t **bleated**
+s The narrator: when Curley attacks Lennie
+c Lennie,Curley
+p The strongest man on the ranch is completely helpless.
+l Crushing Curley’s hand happens only because George orders him to fight back.
+m Workers could not hit the boss’s son, so nobody steps in at first.
+z bleated: the sound of a lamb. He is an innocent creature being hurt for fun.
+= mice-alone | mice | Section 6 | lonely,friend
+t leave ya **all alone**
+s The giant rabbit in Lennie’s mind
+c Lennie,George
+p Lennie is more afraid of losing George than of dying.
+l Crooks frightened him with the same idea in Section 4.
+m A man like Lennie could not have survived the Depression without somebody to guide him.
+z alone: the thing that everyone in the novel fears most.
+= mice-rabbits | mice | Section 1 | dream
+t **tend the rabbits**
+s Lennie: about the farm
+c Lennie,George
+p For Lennie the dream means being trusted to care for something.
+l The rabbit comes back in Section 6 to tell him that he has failed.
+m Poor workers owned no land or animals, so even rabbits were part of a dream.
+z tend: to look after gently. It is the one thing that his hands cannot do.
+= mice-hand | mice | Section 3 | prej,suffer
+t **lost my hand** right here on this ranch
+s Candy: to George and Lennie
+c Candy
+p The ranch takes a man’s body and then has no more use for him.
+l Curley’s hand is crushed soon afterwards, but he will never have to sweep floors.
+m Farm machinery was dangerous, and an injured worker had few rights.
+z right here: he has stayed with the people who ruined him, because he has nowhere to go.
+= mice-help | mice | Section 3 | prej,lonely
+t looked for **help** from face to face
+s The narrator: as Carlson demands to shoot the dog
+c Candy
+p Candy has lived with these men for years, and none of them will defend him.
+l Slim’s opinion decides it, and after that nobody argues.
+m Every man was afraid for his own job, so people kept out of each other’s troubles.
+z face: he asks each of them without speaking, and every one of them fails him.
+= mice-pup | mice | Section 3 | friend,animal
+t since he was **a pup**
+s Candy: about his dog
+c Candy
+p Candy’s dog is his family, and the only one he has left.
+l Slim gives him the chance of a new puppy, as if a friend could be replaced.
+m Men who moved for work had no wives or children, so an animal was often their only company.
+z pup: he is thinking of the dog as it was, and the others can only see what it is now.
+= mice-wall | mice | Section 3 | lonely,loss
+t **faced the wall**
+s The narrator: after the shot is heard
+c Candy
+p Candy’s grief is silent, because nobody would understand it.
+l In Section 6 Carlson cannot understand George’s grief either.
+m Men on ranches were expected to be tough, so sadness had to be hidden.
+z wall: he turns away from people who have turned away from him.
+= mice-amazed | mice | Section 3 | dream,friend
+t looked at one another, **amazed**
+s The narrator: when Candy offers his money
+c George,Lennie,Candy
+p Candy’s savings make the dream seem possible for the first time.
+l It is the happiest moment in the novel, and the fight with Curley follows at once.
+m Three hundred dollars was several months’ wages, so a worker hardly ever had that much.
+z amazed: they never really believed it until now.
+= mice-tramp | mice | Section 5 | dream,prej,loss
+t You God damn **tramp**
+s Candy: to the dead body of Curley’s wife
+c Candy,Curley’s wife
+p Losing his dream makes a gentle old man cruel.
+l Hours earlier he was proud to have friends and land. Now he blames a dead girl.
+m An old worker with no pension had lost his only chance of safety.
+z tramp: an insult for a woman, and also a word for a homeless man, which is what he is afraid of becoming.
+= mice-rights | mice | Section 4 | prej,power
+t You **got no rights**
+s Crooks: to Curley’s wife, in his room
+c Crooks,Curley’s wife
+p Crooks stands up for himself once, and he is punished for it at once.
+l Her threat of hanging comes seconds later, and he never speaks up again.
+m Crooks owns a law book, but the law did not protect Black people.
+z rights: he knows the word well. In this room it is she who has them, and not he.
+= mice-nuts | mice | Section 4 | lonely,suffer
+t A guy **goes nuts**
+s Crooks: to Lennie
+c Crooks
+p Loneliness is as dangerous as an illness.
+l His cruel joke about George not coming back shows what being alone has done to him.
+m Segregation left him with nobody to talk to in the evenings, year after year.
+z nuts: everyone calls Lennie this, and Crooks is afraid that it will happen to him.
+= mice-books | mice | Section 4 | lonely
+t Books **ain’t no good**
+s Crooks: to Lennie
+c Crooks
+p An educated man would give up all his books for one friend.
+l George plays cards alone in Section 2. Both are ways of filling empty time.
+m He could read and knew the law, but no respectable job was open to him.
+z good: books can teach him, and they cannot answer him.
+= mice-foolin | mice | Section 4 | dream,prej
+t **Jus’ foolin’**
+s Crooks: taking back his offer
+c Crooks
+p Crooks kills his own dream before anybody else can do it.
+l He offered to work for nothing only minutes before.
+m For a Black man, hope was a risk. Anything he had could be taken from him.
+z foolin’: he pretends that it was a joke, because it hurts less than losing it.
+= mice-son | mice | Section 2 | power
+t the **boss’s son**
+s Candy: explaining who Curley is
+c Curley
+p Curley’s power was given to him, and he has never earned it.
+l Slim has the opposite kind of power. He has no family name, only skill.
+m In the Depression the owner’s family could sack anyone, because there was always another man waiting.
+z son: it is all that anyone can say about him. Without his father he is nobody.
+= mice-fish | mice | Section 3 | violence,animal
+t **flopping** like a **fish**
+s The narrator: as Lennie holds Curley’s fist
+c Curley,Lennie
+p A bully becomes helpless as soon as somebody stands up to him.
+l Steinbeck uses the same image for his wife’s body in Section 5.
+m The fight could still have cost Lennie his job, because Curley’s word counts for more.
+z fish: out of the water. He cannot survive without his father’s protection.
+= mice-glove | mice | Section 2 | men
+t **glove** fulla **vaseline**
+s Candy: about Curley’s hand
+c Curley,Curley’s wife
+p Curley boasts about his marriage and hurts his wife by doing it.
+l That same hand is crushed by Lennie in Section 3.
+m A wife was seen as belonging to her husband, so the men find this disgusting but say nothing to him.
+z glove: he hides his hand, as he hides his weakness, and makes it into a boast.
+= mice-nicefella | mice | Section 5 | men,lonely
+t He **ain’t a nice fella**
+s Curley’s wife: to Lennie, about Curley
+c Curley’s wife,Curley
+p She is married, and she has nobody to love.
+l She tells Lennie because he is the first person who has listened.
+m Divorce brought shame and poverty, so an unhappy wife usually had to stay.
+z fella: a mild word. She has probably never dared to say even this much aloud.
+= mice-movies | mice | Section 5 | dream,men
+t coulda been **in the movies**
+s Curley’s wife: to Lennie
+c Curley’s wife
+p Her dream was to be seen and admired by everyone.
+l She is the only woman on a ranch where the men refuse even to look at her.
+m Millions went to the cinema every week, and the films sold the idea that anybody could be a star.
+z movies: a place where nothing is real, and neither were the promises made to her.
+= mice-majesty | mice | Section 2 | power
+t moved with a **majesty**
+s The first description of Slim
+c Slim
+p Slim has a natural dignity that money and family cannot give.
+l Curley enters the same room ready to fight, and Slim enters it calmly.
+m Skilled men were hard to replace, so they were treated with respect.
+z majesty: a word for a king. Steinbeck gives it to a working man.
+= mice-string | mice | Section 3 | friend
+t you an’ him **string along**
+s Slim: to George
+c Slim,George,Lennie
+p Slim notices that friendship is unusual here, and he admires it.
+l It is his kindness that makes George tell him the truth about Weed.
+m Most men travelled alone, because jobs were short and nobody could afford to trust anyone.
+z string: tied together. It sounds simple, but it also means that each is bound to the other.
+= mac-minion | macbeth | Act 1 Scene 2 | grit,violence,king
+t Like **valour’s minion**
+s The Captain: reporting the battle to Duncan
+c Macbeth
+p Macbeth is admired because his violence serves his king.
+m Personification: courage itself has chosen him as its favourite.
+z minion: a favourite, and also a servant. Soon he will serve ambition instead.
+= mac-crown | macbeth | Act 3 Scene 1 | king,ambition
+t a **fruitless crown**
+s Macbeth: alone, thinking about Banquo
+c Macbeth
+p Macbeth has given up his soul for something that he cannot pass on.
+m Metaphor of a tree that bears nothing: the crown will die with him.
+z fruitless: without children, and also without any reward.
+= mac-edge | macbeth | Act 4 Scene 1 | violence,king
+t give to the **edge o’ the sword**
+s Macbeth: planning the attack on Macduff’s family
+c Macbeth,Macduff
+p Macbeth now kills children who are no danger to him.
+m Casual, practical language: it sounds like an order to a servant, and not like a crime.
+z sword: in Act 1 it defended Scotland. Now it kills a mother and her babies.
+= mac-spirits | macbeth | Act 1 Scene 5 | magic,ambition,men
+t **pour my spirits** in thine ear
+s Lady Macbeth: waiting for her husband
+c Lady Macbeth,Macbeth
+p Lady Macbeth plans to take over her husband’s mind.
+m Imagery of poison: her words will go in through his ear like a drug.
+z spirits: her courage, and also demons. She sounds like a fourth witch.
+= mac-infirm | macbeth | Act 2 Scene 2 | men,power
+t **Infirm** of purpose!
+s Lady Macbeth: to Macbeth, after the murder
+c Lady Macbeth,Macbeth
+p Lady Macbeth despises her husband for feeling guilty.
+m Exclamation and insult: she takes command while he falls apart.
+z infirm: weak or ill. In the end it is her own mind that becomes ill.
+= mac-daggers | macbeth | Act 2 Scene 2 | violence,power
+t **Give me** the daggers
+s Lady Macbeth: to Macbeth, after the murder
+c Lady Macbeth,Macbeth
+p Lady Macbeth finishes the crime that her husband cannot finish.
+m Imperative: four plain words, and she is giving orders to a famous soldier.
+z me: the moment that puts Duncan’s blood on her own hands.
+= mac-perfumes | macbeth | Act 5 Scene 1 | guilt,suffer
+t All the **perfumes of Arabia**
+s Lady Macbeth: sleepwalking
+c Lady Macbeth
+p Lady Macbeth finds that guilt cannot be covered up.
+m Hyperbole: it echoes Macbeth’s “ocean”, so she feels at last what he felt in Act 2.
+z perfumes: a smell can be hidden, but the stain is still there underneath.
+= mac-fogair | macbeth | Act 1 Scene 1 | magic,nature
+t the **fog and filthy air**
+s The Witches: as they vanish
+c The Witches
+p The Witches poison the world that they enter.
+m Pathetic fallacy and alliteration: the weather is as confused and dirty as the morals of the play.
+z fog: it stops people from seeing clearly, and so do the Witches.
+= mac-inhab | macbeth | Act 1 Scene 3 | magic,looks
+t look **not like the inhabitants** o’ the earth
+s Banquo: seeing the Witches
+c The Witches,Banquo
+p The Witches stand outside God’s natural order.
+m Negative description: he can say only what they are not, because there is no word for what they are.
+z earth: if they do not belong here, the audience will think of hell.
+= mac-hail | macbeth | Act 1 Scene 3 | magic,ambition,king
+t that shalt be **king hereafter**
+s The Third Witch: to Macbeth
+c The Witches,Macbeth
+p The Witches give Macbeth an idea, and he does the rest.
+m Prophecy with “shalt”: it sounds certain, but it does not tell him how or when.
+z hereafter: some time in the future. He is the one who decides not to wait.
+= mac-wicked | macbeth | Act 4 Scene 1 | magic,violence
+t **Something wicked** this way comes
+s The Second Witch: as Macbeth arrives
+c The Witches,Macbeth
+p Macbeth has become so evil that even witches call him wicked.
+m Rhyming couplet, and irony: witches are describing a king.
+z Something: they do not say “someone”. He has stopped being human.
+= mac-double | macbeth | Act 5 Scene 8 | magic,looks
+t palter with us in a **double sense**
+s Macbeth: to Macduff, before he dies
+c The Witches,Macbeth
+p Macbeth was destroyed by words that were true and false at once.
+m Language about language: he finally understands how the Witches’ riddles worked.
+z double: it echoes the spell “Double, double”, so the trick was there from the beginning.
+= mac-confusion | macbeth | Act 3 Scene 5 | magic,power
+t **draw him on** to his confusion
+s Hecate: to the Witches
+c The Witches,Macbeth
+p The Witches want Macbeth to be ruined, and hope is their weapon.
+m Dramatic irony: we hear the plan before Macbeth walks into it.
+z confusion: in Shakespeare’s time it meant ruin, and not only being puzzled.
+= mac-lesser | macbeth | Act 1 Scene 3 | magic,king,ambition
+t **Lesser** than Macbeth, and **greater**
+s The First Witch: to Banquo
+c Banquo,The Witches
+p Banquo will have less power than Macbeth, but he is the better man.
+m Paradox: it sounds impossible, and the rest of the play explains it.
+z greater: it is about goodness, and about the kings who will come from his family.
+= mac-allegiance | macbeth | Act 2 Scene 1 | king,guilt
+t **allegiance clear**
+s Banquo: to Macbeth, just before the murder
+c Banquo
+p Banquo will not do anything that stains his loyalty.
+m Contrast: he says it to the man who is about to murder the king.
+z clear: clean. Macbeth’s hands will be covered in blood within the hour.
+= mac-fly | macbeth | Act 3 Scene 3 | family,violence
+t **Fly**, good Fleance
+s Banquo: as he is attacked
+c Banquo
+p Banquo dies trying to save his son.
+m Repeated imperative: his last thought is for his child, and not for himself.
+z Fly: because the boy escapes, the prophecy can still come true.
+= mac-stick | macbeth | Act 3 Scene 1 | ambition,king
+t Our fears in Banquo **stick deep**
+s Macbeth: alone
+c Banquo,Macbeth
+p Banquo is dangerous to Macbeth simply because he is good.
+m Metaphor: the fear is like a knife or a thorn in Macbeth’s own body.
+z stick: he stabbed Duncan, and now it is fear that stabs him.
+= mac-bloodwill | macbeth | Act 3 Scene 4 | guilt,violence
+t **blood will have blood**
+s Macbeth: after Banquo’s ghost has gone
+c Macbeth,Banquo
+p Murder always leads to punishment.
+m Repetition: the line begins and ends with blood, so there is no way out of it.
+z will: it is certain. Macbeth is predicting his own death.
+= mac-doom | macbeth | Act 4 Scene 1 | magic,king,time
+t the **crack of doom**
+s Macbeth: seeing Banquo’s line of kings
+c Macbeth,Banquo
+p Banquo wins in the end, because his family will rule for ever.
+m Hyperbole: the line of kings seems to stretch to Judgement Day.
+z doom: for Banquo’s family it means for ever, and for Macbeth it means ruin.
+= mac-temple | macbeth | Act 2 Scene 3 | king,faith
+t The Lord’s **anointed temple**
+s Macduff: after finding Duncan’s body
+c Duncan,Macduff
+p Killing Duncan is an attack on God.
+m Religious metaphor: the king’s body is a holy building that has been broken into.
+z anointed: touched with holy oil. God chose this king.
+= mac-sacri | macbeth | Act 2 Scene 3 | king,faith,violence
+t Most **sacrilegious murder**
+s Macduff: telling the others
+c Macduff,Duncan
+p Macduff sees at once that this is worse than an ordinary murder.
+m Religious adjective: he judges the crime by God’s law.
+z sacrilegious: an attack on something holy.
+= mac-tyrant | macbeth | Act 4 Scene 3 | king,power
+t an **untitled tyrant**
+s Macduff: to Malcolm, about Macbeth
+c Macduff,Macbeth
+p Macduff refuses to call a murderer his king.
+m Alliteration: the hard t sounds are like spitting the words out.
+z untitled: he has no right to the throne, whatever he calls himself.
+= mac-villain | macbeth | Act 4 Scene 3 | king,ambition
+t I would **not be the villain**
+s Macduff: when Malcolm tests him
+c Macduff
+p Macduff would not do wrong even for a kingdom.
+m Contrast: he goes on to refuse all of Scotland and the rich East, and Macbeth killed for less.
+z villain: he uses a moral word. He thinks about what is right before what he could gain.
+= mac-wren | macbeth | Act 4 Scene 2 | family,violence
+t the **poor wren**
+s Lady Macduff: before she is attacked
+c Macduff,Lady Macbeth
+p Macbeth’s victims are small, innocent and unprotected.
+m Bird metaphor: the tiny wren fights the owl to protect her young.
+z wren: a very small bird. A good mother will face something much stronger than herself.
+= mac-voice | macbeth | Act 5 Scene 8 | violence,king
+t My **voice** is in my **sword**
+s Macduff: to Macbeth
+c Macduff
+p Macduff acts, and he does not need speeches.
+m Metaphor: his grief is beyond words, so he will let justice speak.
+z voice: Macbeth uses fine words to hide the truth. Macduff’s sword tells it.
+= mac-timefree | macbeth | Act 5 Scene 8 | king,time
+t **The time is free**
+s Macduff: to Malcolm, holding Macbeth’s head
+c Macduff,Malcolm
+p Macbeth’s death frees the whole country.
+m Short, calm statement: after so much noise and blood, there is peace.
+z free: Scotland was a prison under Macbeth, and time can move forward again.
+= mac-seat | macbeth | Act 1 Scene 6 | looks,king
+t This castle hath a **pleasant seat**
+s Duncan: arriving at Macbeth’s castle
+c Duncan
+p Duncan cannot see danger when it looks beautiful.
+m Dramatic irony: the audience knows that he is admiring the place where he will die.
+z pleasant: a gentle, trusting word at the door of a murderer’s house.
+= mac-face | macbeth | Act 1 Scene 4 | looks,king
+t the mind’s construction **in the face**
+s Duncan: about the traitor Cawdor
+c Duncan
+p Duncan knows that faces can lie, and he is still deceived by the next one.
+m Irony and timing: Macbeth walks in just after he has said it.
+z face: nobody can read a mind from a face, and that is how evil gets in.
+= mac-owl | macbeth | Act 2 Scene 4 | nature,king,violence
+t by a **mousing owl** hawk’d at and **kill’d**
+s The Old Man: on the night of the murder
+c Duncan,Macbeth
+p Nature is turned upside down when a subject kills his king.
+m Symbolism: a noble falcon is killed by a lower bird, as Duncan was by Macbeth.
+z mousing: an owl should be hunting mice. It has forgotten its place.
+= mac-entomb | macbeth | Act 2 Scene 4 | nature,king
+t **darkness** does the face of earth **entomb**
+s Ross: the day after the murder
+c Duncan,Macbeth
+p The whole world mourns for the murdered king.
+m Pathetic fallacy and personification: the sun will not rise on a country that has killed its king.
+z entomb: to put in a grave. Scotland itself has been buried.
+= mac-grace | macbeth | Act 5 Scene 8 | king,faith
+t by the **grace of Grace**
+s Malcolm: in the last speech of the play
+c Malcolm
+p Malcolm’s power comes from God, and not from murder.
+m Repetition: he gives the credit to God twice in one short phrase.
+z grace: God’s blessing, which Macbeth lost when he could not say “Amen”.
+= mice-future | mice | Section 1 | friend,dream
+t We **got a future**
+s George: to Lennie, beside the pool
+c George,Lennie
+p Friendship gives George something to look forward to.
+l Crooks and Candy have no plans at all until they hear about George and Lennie’s.
+m Most migrant workers lived from one month’s wages to the next.
+z we: he never says “I” when he talks about the future.
+= mice-leave | mice | Section 4 | friend,lonely
+t George **wun’t go away** and leave me
+s Lennie: to Crooks, who has told him that George might not come back
+c Lennie,George,Crooks
+p Lennie trusts George completely.
+l In the final section he is frightened that George will leave him, and George does stay, in the most terrible way.
+m Migrant workers moved on all the time, so a friend who stayed was very unusual.
+z wun’t: he is certain, in the way that a child is certain about a parent.
+= mice-chickens | mice | Section 3 | dream
+t **tend the chickens**
+s Candy: offering to help on the farm
+c Candy
+p Candy’s dream is very small. He wants a few easy jobs and a place to stay.
+l Lennie dreams of tending rabbits, so the old man and the childlike man want the same gentle life.
+m There were no monthly state pensions until 1940, so an old man had to be useful.
+z tend: to look after something. He wants to be needed.
+= mice-place | mice | Section 4 | power,prej
+t you **keep your place** then
+s Curley’s wife: to Crooks, before she threatens him
+c Curley’s wife,Crooks
+p Curley’s wife is cruel to the one person who has less power than she has.
+l Curley expects her to stay in her own place, which is the house.
+m In the 1930s a white woman’s word could have a Black man killed.
+z place: a position in society, as well as a room in the barn.
+= mice-right | mice | Section 5 | lonely,power
+t Ain’t I got a **right to talk** to nobody?
+s Curley’s wife: to Lennie in the barn
+c Curley’s wife,Lennie
+p She has so little power that she has to ask for an ordinary conversation.
+l Crooks talks about his rights in Section 4, and she is the one who takes them away.
+m A wife in the 1930s was expected to stay at home and obey her husband.
+z right: she knows that she is being treated unfairly.
+= ins-famous | inspector | Act Three | young,blame
+t The famous younger generation who **know it all**
+s Mr Birling: laughing at Sheila and Eric
+c Mr Birling,Sheila,Eric
+p Mr Birling will not learn from anybody younger than he is.
+m Sarcasm and irony: he is the one who thinks that he knows everything, and he has been wrong all evening.
+z famous: he says it to make them look foolish, but Priestley thinks that they are right.
+= ins-overtired | inspector | Act Three | young,blame
+t They’re **over-tired**
+s Mrs Birling: about Sheila and Eric
+c Mrs Birling,Sheila,Eric
+p Mrs Birling refuses to take her children’s feelings seriously.
+m Patronising tone: she explains their guilt away as if they were babies.
+z over-tired: a word for small children, although Sheila is old enough to be married.
+= mac-screw | macbeth | Act 1 Scene 7 | ambition,men
+t **screw your courage** to the sticking-place
+s Lady Macbeth: when Macbeth asks what will happen if they fail
+c Lady Macbeth,Macbeth
+p Lady Macbeth gives her husband the courage to commit murder.
+m Metaphor and imperative: courage is tightened like a string or a weapon, until it is ready to use.
+z screw: a forceful, mechanical word. She treats his courage like a tool.
 `;
 const TEXTS=Object.fromEntries(POEMS.map(([id,n,by])=>[id,{name:n,by,group:'Poetry anthology'}]));
 const BOOKS={mice:['Of Mice and Men','John Steinbeck'],inspector:['An Inspector Calls','J B Priestley'],macbeth:['Macbeth','William Shakespeare']};
