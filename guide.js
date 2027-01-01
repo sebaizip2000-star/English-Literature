@@ -105,8 +105,8 @@ M. Context in one block at the start
 ## essay | The essay shape
 # One shape for every essay
 @steps The same five steps each time <<
-Introduction | Two sentences. **Answer** the question at once.
-Main paragraphs | Four or five. Each one starts with an **idea**.
+Introduction | Learn one for each book and change only the theme or character ([see them](#plans)). Then **answer** the question.
+Main paragraphs | Four. Each one starts with an **idea**.
 Evidence | Short quotes, inside your own sentences.
 Explain | Why it matters: the effect, the context or the comparison.
 Conclusion | One or two sentences: your **final judgement**, and not a list.
@@ -131,9 +131,9 @@ Reading a quote again and again feels useful, but it fades quickly. **Trying to 
 ### In what order?
 @steps If you do not have long <<
 1 Events | The story of each text. No quote helps if you do not know when it happens.
-2 Core quotes | Twelve for each book. They cover nearly every theme and character.
+2 Core quotes | The gym teaches the most useful ones first. About forty for each book cover every essay plan.
 3 Poem pairs | One best partner for every poem.
-4 Plans | Read a question, plan for five minutes, and then compare with the plan here.
+4 Plans | Choose an [essay plan](#plans) and learn it one paragraph at a time.
 5 Timed answers | One full essay for each question type.
 >>
 `;

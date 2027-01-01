@@ -1,6 +1,7 @@
 // The quote bank: everything in the pop-up window, the quote cards in the notes, Quick learn and the quote gym.
 // "= id | poem or text | where | themes", then "t the exact words" (bold = the part to remember; " / " = a line break),
 // "p the point it proves", "m method: effect" (for Of Mice and Men, m is the context, because that is what earns the marks), "z word: why it is worth zooming in on" (optional).
+// Of Mice and Men quotes also have "l link: how it connects to the rest of the novel".
 // Books and plays also have "s who says it: the moment" and "c the characters it is about". A * after the id marks the core set, which is learnt first.
 // Every quote must be found word for word in the text by eng-tools/verify.js. Keep them short. Keep ids: saved stars and gym progress use them.
 const THEMES={love:'Love',loss:'Loss and memory',death:'Death',child:'Childhood',family:'Parents and children',power:'Power and control',suffer:'Suffering',self:'Identity and language',faith:'Faith and wonder',nature:'Nature',time:'Time',grit:'Strength and courage',ambition:'Ambition',guilt:'Guilt and conscience',magic:'Witches and fate',king:'Kings and order',men:'Men and women',looks:'Appearance and reality',violence:'Violence',dream:'Dreams and the future',lonely:'Loneliness',friend:'Friendship',prej:'Prejudice',animal:'Animals',duty:'Responsibility',klass:'Class and money',young:'Young and old',repute:'Secrets and reputation',blame:'Blame and regret'};
@@ -797,6 +798,7 @@ t the **loneliest guys** in the world
 s George to Lennie: by the pool, on the first evening
 c George
 p Ranch workers have no home, no family and nobody who cares about them.
+l George says it just before he adds that he and Lennie are different.
 m Migrant workers moved from job to job in the Depression, so friendships rarely lasted.
 z loneliest: George says it to show Lennie that they are different, because they have each other.
 
@@ -805,6 +807,7 @@ t live off the **fatta the lan’**
 s Lennie: joining in with the story of their farm
 c Lennie,George
 p The dream is about freedom, safety and never being hungry.
+l The same words come back in Section 6, just before Lennie is shot.
 m This is their version of the American Dream: own your land and answer to nobody.
 z fatta: food matters to people who often go without.
 
@@ -813,6 +816,7 @@ t you got me to **look after you**
 s Lennie to George: he knows this part of the story by heart
 c Lennie,George
 p Their friendship protects them both from loneliness.
+l George keeps the promise until the last page, when looking after him means killing him.
 m Most men travelled alone, so other characters find the pair strange or suspicious.
 z after: caring for someone is rare in this world.
 
@@ -821,6 +825,7 @@ t the way a **bear** drags his **paws**
 s Steinbeck: the first description of Lennie walking
 c Lennie
 p Lennie is strong but does not understand his own strength.
+l He is compared with a bear, a horse, a dog and a bull before the novel ends.
 m There was no help for people with learning disabilities. He is safe only while George is there.
 z paws: he is compared with animals from the start, which hints at how he will die.
 
@@ -829,6 +834,7 @@ t I ought to of **shot that dog** myself
 s Candy to George: after Carlson has killed his old dog
 c Candy
 p Candy feels that he let his only friend down.
+l George remembers this. In the end he shoots Lennie himself.
 m Old and disabled workers had no pension. He fears that he will be got rid of in the same way.
 z myself: George remembers this. In the end he does not leave Lennie to strangers.
 
@@ -837,6 +843,7 @@ t A guy **needs somebody**
 s Crooks to Lennie: alone together in the harness room
 c Crooks
 p Everybody needs company, however proud they seem.
+l Curley’s wife says almost the same thing in the barn a day later.
 m Segregation kept Crooks out of the bunkhouse because he was Black.
 z needs: not wants. Loneliness makes people ill.
 
@@ -845,6 +852,7 @@ t Nobody never **gets to heaven**
 s Crooks to Lennie: he does not believe in the farm
 c Crooks
 p Crooks has seen too many dreams fail.
+l He is right. The farm is lost in the very next section.
 m Few poor workers ever saved enough to buy land, so the American Dream was mostly out of reach.
 z heaven: owning land seems as far away as the next life.
 
@@ -853,6 +861,7 @@ t I **get awful lonely**
 s Curley’s wife to Lennie: in the barn, shortly before she dies
 c Curley’s wife
 p She looks for company, not for trouble.
+l It is almost what Crooks says: “A guy needs somebody”.
 m Women depended on their husbands, and she is the only woman on the ranch.
 z awful: she cannot hide it any longer. “Lonely” is the word that the men use too. She is more like them than they think.
 
@@ -861,6 +870,7 @@ t I coulda made **somethin’ of myself**
 s Curley’s wife to Lennie: telling him about her chance to be in films
 c Curley’s wife
 p She had a dream too, and she feels that her life has been wasted.
+l George and Lennie’s dream is still ahead of them. Hers is already over, and both end that afternoon.
 m Hollywood offered an escape, but most young women had few choices except marriage.
 z coulda: it is already in the past.
 
@@ -869,6 +879,7 @@ t the **prince of the ranch**
 s Steinbeck: Slim comes into the bunkhouse
 c Slim
 p Slim is wise, fair and respected by everyone.
+l Curley is the boss’s son, but nobody would ever call him a prince.
 m He is skilled, so his job is safe. This was unusual when so many people were out of work.
 z prince: he is born to lead. The boss owns the ranch, but Slim rules it.
 
@@ -877,6 +888,7 @@ t **scared** of each other
 s Slim to George: wondering why men do not travel together
 c Slim,George
 p Fear and mistrust keep people alone.
+l George and Lennie are the exception, which is why everyone is curious about them.
 m When there were too few jobs, every other worker was a rival.
 z scared: these are tough men, so the word is a surprise.
 
@@ -885,14 +897,16 @@ t You **hadda**, George
 s Slim to George: after George has shot Lennie
 c Slim,George
 p George’s choice was cruel and kind at the same time.
+l He is the only person who understands. Carlson has no idea what is wrong.
 m Lennie would have faced a lynch mob, or been locked up. There was no fair trial or care waiting for him.
 z hadda: Slim says that there was no choice, but George still has to live with it.
 
 = mice-terrier | mice | Section 3 | violence,animal
 t like a **terrier**
-s Steinbeck: Curley looking for somebody to fight
+s Steinbeck: Curley stepping up to Lennie to start the fight
 c Curley
 p Curley is small, aggressive and always looking for trouble.
+l Lennie is compared with a bear. We can guess who would win.
 m The boss’s son can hit workers without losing his place, and they would lose theirs.
 z terrier: a little dog that picks fights to look big.
 
@@ -901,6 +915,7 @@ t a **proud, aloof** man
 s Steinbeck: describing Crooks
 c Crooks
 p Crooks keeps his distance to protect himself.
+l He soon lets Lennie in, so the pride is hiding loneliness.
 m He lives with racism every day, so he tries to keep people out before they can hurt him.
 z proud: he owns books, including a law book. He knows his rights, but he cannot use them.
 
@@ -909,6 +924,7 @@ t **strung up** on a tree
 s Curley’s wife to Crooks: threatening him
 c Curley’s wife,Crooks
 p Even a powerless white woman has power over a Black man.
+l She has no power over Curley, so she uses her power over Crooks.
 m Lynching was a real danger. Her word would be believed and his would not.
 z strung: such a casual word for murder.
 
@@ -917,6 +933,7 @@ t I done **another bad thing**
 s Lennie, alone: he realises what he has done to Curley’s wife
 c Lennie
 p Lennie knows that he has done wrong, but does not really understand it.
+l He also killed the mouse and the puppy without meaning to.
 m The law and the ranch would treat him as a murderer, not as someone who needed care.
 z another: he counts it with the puppy. He has no word for murder. He speaks like a child who has broken something.
 
@@ -925,8 +942,518 @@ t **eatin’ them two** guys
 s Carlson: watching Slim and George walk away
 c Carlson
 p Most people in this world cannot understand friendship.
+l Carlson also shot Candy’s dog, and did not see why Candy was upset.
 m Hard, lonely lives have taught men like Carlson not to feel.
 z them two: he cannot see why anyone would grieve, so the novel ends without comfort.
+
+= mice-easy | mice | Section 1 | friend,lonely
+t live **so easy**
+s George to Lennie: losing his temper by the pool
+c George,Lennie
+p George often wishes for freedom, but he never leaves Lennie.
+l Seconds later he feels ashamed, and tells Lennie the story of the farm.
+m A man on his own could find work more easily and spend his pay as he liked.
+z easy: without Lennie his life would be easy, and also empty.
+
+= mice-bull | mice | Section 2 | animal,violence
+t strong as a **bull**
+s George to the boss: recommending Lennie as a worker
+c Lennie,George
+p Lennie is valued for his strength and nothing else.
+l The same strength later crushes Curley’s hand and kills Curley’s wife.
+m Ranch owners paid for strong bodies. Nobody cared what happened to the man.
+z bull: a useful animal until it becomes dangerous.
+
+= mice-fambly | mice | Section 6 | lonely,friend
+t got **no fambly**
+s George to Lennie: telling him the story of the farm for the last time
+c George
+p Ranch workers have nobody who would notice if they disappeared.
+l He says almost the same thing in Section 1. This time he is about to lose the only family he has.
+m Migrant workers left home to find work, and many never went back.
+z fambly: George and Lennie have made their own family out of two people.
+
+= mice-purty | mice | Section 3 | dream,prej
+t They’ll **can me** purty soon
+s Candy to George: offering his savings for the farm
+c Candy
+p Candy knows that he will be thrown out when he is too old to work.
+l It comes just after the shooting of his dog, which was also old and no longer useful.
+m Workers like Candy had no pension, so losing his job could mean starving.
+z can: slang for sack. He sounds like rubbish being thrown away.
+
+= mice-dog | mice | Section 3 | animal,death
+t ain’t no good **to himself**
+s Slim to Candy: agreeing that the old dog should be shot
+c Candy,Slim
+p On the ranch, anything weak or old is got rid of.
+l George later shoots Lennie in the same way, in the back of the head.
+m There was no help for the old or disabled, so a worker had to be useful to survive.
+z good: a life is measured by how useful it is.
+
+= mice-eye | mice | Section 2 | men,prej
+t got **the eye**
+s Candy to George: gossiping about Curley’s wife
+c Curley’s wife,Candy
+p The men have decided what she is before we even meet her.
+l Candy blames her again when he finds her body and sees the dream is over.
+m A wife who talked to other men was quickly called immoral in the 1930s.
+z eye: it means that she flirts. Candy never asks if she is lonely.
+
+= mice-madeup | mice | Section 2 | men,looks
+t **heavily** made up
+s Steinbeck: her first appearance, in the bunkhouse doorway
+c Curley’s wife
+p She dresses to be noticed, on a ranch where there is nowhere to go.
+l Later we learn that she wanted to be a film star. She is still dressing for that life.
+m Cinema was a cheap escape from poverty, and its stars were copied everywhere.
+z heavily: she tries too hard, because nobody pays her any real attention.
+
+= mice-jail | mice | Section 2 | men,prej
+t **jail** bait
+s George to Lennie: warning him after she leaves
+c Curley’s wife,George
+p George sees her as a danger and not as a person.
+l His fear comes true. Lennie kills her, and it costs him his life.
+m In Weed a girl accused Lennie, and men with guns came after him. People believed the worst quickly.
+z bait: she is described as part of a trap.
+
+= mice-name | mice | The whole novel | men,prej
+t **Curley’s** wife
+s Everyone: what people call her all through the novel
+c Curley’s wife,Curley
+p She has no name, so she is treated as something that Curley owns.
+l Crooks is usually called “the stable buck” in the same way. A label replaces the person.
+m A wife in the 1930s was expected to obey, and she depended on her husband’s money.
+z Curley’s: the apostrophe shows that she belongs to him.
+
+= mice-bindle | mice | Section 4 | power,prej
+t **bindle** stiffs
+s Curley’s wife: to Crooks, Candy and Lennie
+c Curley’s wife,Crooks
+p She insults the men because she is hurt that they want her to leave.
+l She came in for company. Minutes later she is threatening Crooks.
+m A bindle was the rolled blanket a homeless worker carried. Everything he owned was in it.
+z stiffs: slang for a tramp, but it also means dead bodies.
+
+= mice-nothing | mice | Section 4 | prej,power
+t reduced himself **to nothing**
+s Steinbeck: Crooks after Curley’s wife threatens him
+c Crooks
+p Crooks protects himself by hiding every feeling.
+l At the start of the evening he was “proud, aloof”. By the end he gives up his place on the farm.
+m A Black man could be lynched because of a white woman’s word, so he could not answer back.
+z himself: he has to do it to himself, because that is how he has learnt to stay alive.
+
+= mice-young | mice | Section 5 | death,men
+t **sweet** and young
+s Steinbeck: describing Curley’s wife after her death
+c Curley’s wife
+p She looks peaceful only when she is dead.
+l Before this the men only called her a danger. It is the first kind description of her.
+m Women like her had little chance of happiness, because their lives depended on the man they married.
+z young: we have almost forgotten that she is hardly more than a girl.
+
+= mice-machine | mice | Section 3 | violence,power
+t caught **in a machine**
+s Slim to Curley: telling him how to explain his broken hand
+c Slim,Curley,Lennie
+p Slim has more real power than the boss’s son.
+l Curley agrees because he is afraid of being laughed at.
+m Workers were often hurt by farm machines and nobody asked questions, so the lie is easy to believe.
+z machine: ranch life crushes people, just as a machine does.
+
+= mice-guts | mice | Section 5 | violence,blame
+t **shoot the guts** outta
+s Curley: after his wife’s body is found
+c Curley
+p Curley wants revenge more than he wants justice.
+l He never touches his wife or says goodbye. Slim is the one who checks her gently.
+m Mobs sometimes killed people before the law arrived, so Lennie would never have a trial.
+z guts: he wants Lennie to suffer, and not only to die.
+
+= mice-understand | mice | Section 2 | friend,power
+t **understanding** beyond thought
+s Steinbeck: describing the way that Slim speaks
+c Slim
+p Slim understands people without being told.
+l George trusts him at once, and tells him what happened in Weed.
+m Men who moved from ranch to ranch learnt not to trust anybody, so this is unusual.
+z beyond: it is wiser than cleverness. Slim knows what people feel.
+
+= mice-word | mice | Section 2 | power
+t **his word** was taken on any subject
+s Steinbeck: describing Slim’s authority
+c Slim
+p Everybody on the ranch respects Slim’s opinion.
+l When he agrees that Candy’s dog should die, the argument is over.
+m The boss and Curley have power because they own land. Slim has earned his.
+z any: it covers far more than work.
+
+= mice-hates | mice | Section 2 | violence,power
+t **hates** big guys
+s Candy to George: explaining why Curley picks on Lennie
+c Curley
+p Curley attacks other men because he feels small.
+l It warns us about the fight. He chooses Lennie, who does not want to hurt anyone.
+m Fights were common among men with no family, no future and nothing to do.
+z hates: it is not a fair fight that he wants. He wants to feel big.
+
+= mice-cage | mice | Section 5 | death,prej
+t put him **in a cage**
+s Slim to George: what would happen to Lennie if he lived
+c Lennie,Slim
+p There is no safe place for Lennie in this society.
+l It is why George shoots him. A quick death is kinder than being locked up.
+m Many people with learning disabilities were locked in institutions for life.
+z cage: people put animals in cages, and Lennie has been treated like an animal since Section 1.
+
+= mice-work | mice | Section 4 | dream,prej
+t work **for nothing**
+s Crooks: asking to join the farm
+c Crooks
+p Crooks wants a home and friends more than he wants money.
+l Minutes earlier he laughed at the dream. Soon afterwards he says that he was only joking.
+m Black workers were given the worst places to live and were kept apart. A shared home would be a new life.
+z nothing: he asks for so little, and he still does not get it.
+
+= mice-buck | mice | Sections 2 and 4 | prej
+t **stable** buck
+s The men: what they call Crooks
+c Crooks
+p The men see his race and his job before they see him.
+l Slim calls him Crooks. Curley’s wife has no name at all.
+m Racist language was normal in the 1930s, and nobody on the ranch questions it.
+z buck: a word for a male animal, so he is placed beside the horses.
+
+= mice-shed | mice | Section 4 | prej,lonely
+t a **little shed**
+s Steinbeck: describing where Crooks lives
+c Crooks
+p Crooks is kept away from everybody else.
+l The other men share a bunkhouse, where they talk and play cards without him.
+m Segregation kept Black and white people apart, even where they worked together.
+z little: a small space for a man who has been made to feel small.
+
+= mac-damnation | macbeth | Act 1 Scene 7 | guilt,faith
+t **deep damnation**
+s Macbeth, alone: listing the reasons not to kill Duncan
+c Macbeth
+p Macbeth knows that murder will send him to hell, and he still does it.
+m Alliteration: the heavy d sounds are like a drum or a funeral bell.
+z damnation: he is thinking about God’s punishment, and not only about being caught.
+
+= mac-amen | macbeth | Act 2 Scene 2 | guilt,faith
+t I **could not say** ‘Amen’
+s Macbeth to his wife: straight after the murder
+c Macbeth
+p Macbeth feels cut off from God.
+m Plain, simple words: he is too shocked for the grand speeches of Act 1.
+z Amen: the end of a prayer. He needed a blessing and could not ask for it.
+
+= mac-gory | macbeth | Act 3 Scene 4 | guilt,magic,violence
+t never shake thy **gory locks** at me
+s Macbeth to Banquo’s ghost: at the banquet
+c Macbeth,Banquo
+p The people Macbeth kills do not leave him alone.
+m Imperative: he gives orders to a ghost, and the ghost does not obey.
+z gory: covered in blood, so the sign of guilt has come back.
+
+= mac-fears | macbeth | Act 5 Scene 5 | guilt,loss
+t I have almost **forgot the taste** of fears
+s Macbeth: hearing women scream in the castle
+c Macbeth
+p Killing has left Macbeth unable to feel.
+m Metaphor: fear is like a food that he used to know and can no longer taste.
+z almost: a small part of him still remembers being human.
+
+= mac-undone | macbeth | Act 5 Scene 1 | guilt,suffer
+t what’s done **cannot be undone**
+s Lady Macbeth: sleepwalking, near the end of the scene
+c Lady Macbeth
+p Lady Macbeth finally understands that she cannot escape what she did.
+m Repetition: “done” and “undone” go round in a circle, like her thoughts.
+z cannot: it is final. In Act 3 she told Macbeth that “what’s done is done”.
+
+= mac-kings | macbeth | Act 1 Scene 3 | magic,king,ambition
+t Thou shalt **get kings**
+s The Witches to Banquo: his children will rule, although he never will
+c Banquo,The Witches
+p The Witches say what will happen, but they never tell anyone to act.
+m Prophecy with “shalt”: it sounds certain, and so it tempts people.
+z get: be the father of. It means that Macbeth’s own crown leads nowhere.
+
+= mac-woman | macbeth | Act 4 Scene 1 | magic,looks
+t **none of woman born**
+s The second apparition: telling Macbeth that no such man can harm him
+c The Witches,Macbeth,Macduff
+p The Witches give Macbeth false confidence.
+m Equivocation: the words are true but deceive him, because Macduff was cut from his mother’s body.
+z none: it sounds as if nobody can hurt him. That is the trap.
+
+= mac-bold | macbeth | Act 4 Scene 1 | violence,magic
+t Be **bloody, bold**, and resolute
+s The second apparition: advising Macbeth
+c The Witches,Macbeth
+p Evil pushes Macbeth to kill without thinking.
+m Imperative, alliteration and a list of three: it is as easy to remember as a spell.
+z bloody: violence comes first. Once he feared blood, and now he is told to enjoy it.
+
+= mac-fiends | macbeth | Act 5 Scene 8 | magic,looks
+t these **juggling fiends**
+s Macbeth: he has just learnt how Macduff was born
+c Macbeth,The Witches
+p Macbeth sees too late that the Witches have tricked him.
+m Metaphor: they have juggled with words like performers at a fair.
+z fiends: devils. Banquo warned him about this in Act 1.
+
+= mac-brains | macbeth | Act 1 Scene 7 | men,violence,family
+t **dash’d the brains** out
+s Lady Macbeth: saying what she would do to her own baby to keep a promise
+c Lady Macbeth
+p Lady Macbeth uses horror to shame her husband into murder.
+m Violent imagery: a mother and baby should be the most gentle picture there is.
+z dash’d: quick and careless, as if the child were an object.
+
+= mac-royalty | macbeth | Act 3 Scene 1 | king,ambition
+t his **royalty of nature**
+s Macbeth, alone: explaining why he is afraid of Banquo
+c Banquo,Macbeth
+p Macbeth is jealous because Banquo is naturally noble.
+m Metaphor: Banquo is like a king inside, although Macbeth has the crown.
+z nature: Banquo was born with it. Macbeth had to steal his.
+
+= mac-cursed | macbeth | Act 2 Scene 1 | guilt,ambition,faith
+t the **cursed thoughts**
+s Banquo: praying for help on the night of the murder
+c Banquo
+p Banquo is tempted too, but he asks God to help him resist.
+m Religious language: he treats temptation as something evil to fight.
+z cursed: he names his thoughts as wrong. Macbeth wants to hide his.
+
+= mac-horror | macbeth | Act 2 Scene 3 | violence,king
+t **O horror**, horror, horror!
+s Macduff: he has just found Duncan’s body
+c Macduff
+p Macduff’s shock is real, so we trust him.
+m Repetition of one word: he is too shocked to make a sentence.
+z horror: three times, like the Witches’ chants. Evil has come into the castle.
+
+= mac-pretty | macbeth | Act 4 Scene 3 | family,suffer,violence
+t **All my pretty ones?**
+s Macduff: hearing that his wife and children have been murdered
+c Macduff
+p Macbeth’s victims are innocent, and somebody loved them.
+m Rhetorical question: he cannot take in what he has heard.
+z pretty: a tender word for children, spoken by a soldier.
+
+= mac-hound | macbeth | Act 5 Scene 8 | violence,king
+t **Turn, hell-hound**, turn!
+s Macduff to Macbeth: meeting him in battle
+c Macduff,Macbeth
+p Macduff fights for justice against a man who has become evil.
+m Repeated imperative and metaphor: he gives orders to the king as if he were a dog.
+z hell-hound: an animal from hell, which is where Macbeth belongs now.
+
+= mac-meek | macbeth | Act 1 Scene 7 | king,guilt
+t Hath borne his faculties **so meek**
+s Macbeth, alone: admitting that Duncan is a good king
+c Duncan,Macbeth
+p Duncan used his power gently, so there is no excuse for killing him.
+m Contrast: “faculties” means royal powers, and “meek” means humble.
+z meek: a word from the Bible. It makes Duncan seem holy.
+
+= mac-trust | macbeth | Act 1 Scene 4 | king,looks
+t An **absolute trust**
+s Duncan: talking about the traitor, the Thane of Cawdor
+c Duncan,Macbeth
+p Duncan trusts people too easily.
+m Dramatic irony and timing: Macbeth, the next traitor, walks in as he says it.
+z absolute: complete, with no doubt at all. He makes the same mistake twice.
+
+= mac-robe | macbeth | Act 5 Scene 2 | king,power,looks
+t a **giant’s robe** / Upon a dwarfish thief
+s Angus: talking about Macbeth as king
+c Macbeth
+p Macbeth was never fit to be king.
+m Simile and clothing imagery: the title hangs loosely on him.
+z thief: he stole the crown. It does not belong to him.
+
+= ins-costs | inspector | Act One | klass,power
+t **lower costs** and **higher prices**
+s Mr Birling: his toast at the engagement dinner
+c Mr Birling,Gerald
+p Birling sees everything, even his daughter’s marriage, as business.
+m Balanced phrase: two short halves make greed sound like a neat slogan.
+z lower: lower costs mean lower wages for girls like Eva.
+
+= ins-earth | inspector | Act One | klass,power
+t **asking for the earth**
+s Mr Birling: why he refused his workers a small pay rise
+c Mr Birling,Eva Smith
+p Birling calls it greed when poor people ask for enough to live on.
+m Exaggeration: the workers only wanted a little more money each week.
+z earth: the Inspector uses the word again, and says that asking for the earth is better than taking it.
+
+= ins-noblame | inspector | Act Two | blame,duty
+t I accept **no blame**
+s Mrs Birling: after she admits that she turned Eva away
+c Mrs Birling
+p Mrs Birling refuses to see that she has done wrong.
+m Short, flat statement: she closes the subject as if she were in charge.
+z no: there is no doubt in it at all, so her fall is greater when she learns about the baby.
+
+= ins-father | inspector | Act Two | blame,family,duty
+t look for the **father of the child**
+s Mrs Birling: telling the Inspector what she said to Eva
+c Mrs Birling,Eva Smith,Eric
+p She blames somebody else, and it turns out to be her own son.
+m Dramatic irony: the audience guesses that it is Eric before she does.
+z father: the word destroys her own family.
+
+= ins-impert | inspector | Act Two | klass,repute
+t **gross impertinence**
+s Mrs Birling: why she disliked Eva, who had used the name Birling
+c Mrs Birling,Eva Smith
+p She cares more about good manners than about a starving girl.
+m Formal, pompous vocabulary: she hides cruelty behind polite words.
+z gross: disgusting. She uses it about a name, and not about a death.
+
+= ins-onlyboy | inspector | Act Two | family,young,looks
+t He’s **only a boy**
+s Mrs Birling: shocked by the idea that Eric drinks
+c Mrs Birling,Eric
+p The Birlings do not know their own children.
+m Dramatic irony: the “boy” is an adult who drinks too much and is about to be a father.
+z only: she talks him down, so she never has to take him seriously.
+
+= ins-pleased | inspector | Act One, stage directions | young,klass
+t **very pleased** with life
+s Priestley: the first description of Sheila
+c Sheila
+p Sheila starts the play happy, spoilt and unaware of how poor people live.
+m Stage direction: it gives an actor a cheerful mood that the Inspector will destroy.
+z pleased: she has never had a reason not to be. Eva was young too, and had nothing.
+
+= ins-never | inspector | Act One | blame,young
+t I’ll **never, never** do it again
+s Sheila: she realises that she cost Eva her job at Milwards
+c Sheila
+p Sheila admits her fault at once and wants to change.
+m Repetition: it sounds like a child’s promise, but she keeps it.
+z never: it is a promise about the future, which her parents refuse to make.
+
+= ins-learnt | inspector | Act Three | young,blame
+t you don’t seem to have **learnt anything**
+s Sheila to her parents: after the Inspector has gone
+c Sheila,Mr Birling,Mrs Birling
+p The children have become wiser than their parents.
+m Role reversal: a daughter tells her parents off, and she sounds like the Inspector.
+z learnt: the whole play is a lesson, and she is the one who has understood it.
+
+= ins-did | inspector | Act Three | blame,duty,young
+t I **did what I did**
+s Eric: when the others decide that the Inspector was a fake
+c Eric
+p Eric knows that his guilt is real, even if the Inspector was not.
+m Repetition of plain words: he makes no excuses.
+z did: a fact that cannot be changed. His father only worries about what people know.
+
+= ins-ashamed | inspector | Act Three | young,family,blame
+t I’m **ashamed of you**
+s Eric to his parents: throwing his mother’s words back at her
+c Eric,Mr Birling,Mrs Birling
+p The young judge the old, and they are right.
+m Role reversal: his mother has just said the same thing to him.
+z ashamed: his parents fear being shamed in public. He is ashamed of how they think.
+
+= ins-trouble | inspector | Act Three | family,young
+t not the kind of father a chap **could go to**
+s Eric to Mr Birling: why he never asked for help
+c Eric,Mr Birling
+p Birling has failed as a father.
+m Plain, colloquial speech: for once Eric tells his father the truth.
+z could: he wanted help, and it was not possible to ask.
+
+= ins-nasty | inspector | Act Three | violence,men,blame
+t a chap **easily turns nasty**
+s Eric: admitting that he forced his way into Eva’s room
+c Eric,Eva Smith
+p Eric used his power over a girl who could not refuse him.
+m Euphemism: a mild phrase covers something terrible, because he is ashamed.
+z chap: he says “a chap” and not “I”, so he still finds it hard to take all the blame.
+
+= ins-fprince | inspector | Act Two | love,looks,men
+t the wonderful **Fairy Prince**
+s Sheila to Gerald: after he says that he rescued Daisy Renton
+c Gerald,Sheila
+p Gerald enjoyed being a hero, and Sheila can see it.
+m Sarcasm and fairy-tale imagery: in real life this story has no happy ending.
+z Prince: a rich man who rescues a poor girl, and who keeps all the power.
+
+= ins-grateful | inspector | Act Two | love,klass,men
+t **intensely** grateful
+s Gerald: describing how Daisy Renton felt about him
+c Gerald,Eva Smith
+p Eva had so little that basic kindness seemed enormous.
+m Strong adverb: the feeling is out of proportion, which shows how badly everyone else treated her.
+z grateful: you are grateful to somebody above you. It was never an equal relationship.
+
+= ins-rope | inspector | Act Two | looks,blame,young
+t **giving us the rope**
+s Sheila: warning the others about the Inspector
+c Sheila,The Inspector
+p The Inspector lets people prove their own guilt, and Sheila is the first to notice.
+m Metaphor of hanging: each lie or excuse pulls the noose tighter.
+z rope: a word about execution, so the family are on trial.
+
+= ins-slab | inspector | The Inspector’s questioning | death,suffer
+t a **burnt-out inside** on a slab
+s The Inspector: describing Eva’s body
+c The Inspector,Eva Smith
+p Eva’s death is real and horrible, and the family must face it.
+m Shocking imagery: it breaks into the comfortable dining room.
+z slab: a cold, hard surface for a body. She is treated as an object even in death.
+
+= ins-amused | inspector | Act Three | young,blame
+t as **amused** as we are
+s Mr Birling: sure that Sheila and Eric will soon laugh about it
+c Mr Birling
+p Birling has learnt nothing at all.
+m Dramatic irony: the telephone rings moments later.
+z amused: a girl may be dead, and he thinks that it is a joke.
+
+= ins-way | inspector | The last lines | time,duty
+t a **police inspector** is on his way here
+s Mr Birling: repeating what he has heard on the telephone
+c Mr Birling,The Inspector
+p Nobody can escape the consequences of what they do.
+m Cyclical structure and a cliffhanger: the evening is about to start again.
+z way: it is happening now. They had one chance to change, and the parents wasted it.
+
+= ins-hardup | inspector | Act Two | klass,suffer
+t **desperately** hard up
+s Gerald: describing Eva when he met her
+c Gerald,Eva Smith
+p Poverty leaves Eva with no real choices.
+m Strong adverb beside casual slang: Gerald is uncomfortable about how serious it was.
+z desperately: without hope. She accepts his help because she is hungry.
+
+= ins-pretty | inspector | Act Two | men,love
+t **young and pretty** and warm-hearted
+s Gerald: explaining why he was attracted to Daisy Renton
+c Gerald,Eva Smith
+p Men notice Eva’s looks first and her needs second.
+m List of three: her kindness comes last.
+z pretty: her looks help to cost her the job at Milwards, and attract men who use her.
+
+= ins-behaved | inspector | Act One | looks,repute,family
+t a nice **well-behaved** family
+s Gerald: joking with Mr Birling before the Inspector comes
+c Gerald,Mr Birling
+p The family look respectable, and every one of them is hiding something.
+m Dramatic irony: a joke at dinner turns out to be completely wrong.
+z well-behaved: a phrase for children. It is about manners, and not about being good.
 `;
 const TEXTS=Object.fromEntries(POEMS.map(([id,n,by])=>[id,{name:n,by,group:'Poetry anthology'}]));
 const BOOKS={mice:['Of Mice and Men','John Steinbeck'],inspector:['An Inspector Calls','J B Priestley'],macbeth:['Macbeth','William Shakespeare']};
@@ -935,9 +1462,9 @@ const BANK=[], QUOTE={};
 {
  let e=null; for(const l of BANKTEXT.split('\n').map(x=>x.trim()).filter(Boolean)){
   if(l.startsWith('= ')){ const c=l.slice(2).split(' | '); if(c.length!==4) throw Error('Quote bank: '+l); const core=c[0].endsWith('*');
-   e={id:c[0].replace('*',''),core,text:c[1],where:c[2],themes:c[3].split(','),t:'',p:'',m:'',z:'',s:'',c:''};
+   e={id:c[0].replace('*',''),core,text:c[1],where:c[2],themes:c[3].split(','),t:'',p:'',m:'',z:'',s:'',c:'',l:''};
    if(QUOTE[e.id]||!TEXTS[e.text]||e.themes.some(t=>!THEMES[t])) throw Error('Quote bank entry: '+l); BANK.push(e); QUOTE[e.id]=e; }
-  else { const k=l[0]; if(l[1]!==' '||!'tpmzsc'.includes(k)||e[k]) throw Error('Quote bank line: '+l); e[k]=l.slice(2); }
+  else { const k=l[0]; if(l[1]!==' '||!'tpmzscl'.includes(k)||e[k]) throw Error('Quote bank line: '+l); e[k]=l.slice(2); }
  }
- for(const x of BANK){ if(!x.t||!x.p||!x.m||!/\*\*/.test(x.t)||TEXTS[x.text].book&&!(x.s&&x.c&&x.z)) throw Error('Quote bank part missing: '+x.id); x.plain=x.t.replace(/\*\*/g,''); x.chars=x.c?x.c.split(','):[]; }
+ for(const x of BANK){ if(!x.t||!x.p||!x.m||!/\*\*/.test(x.t)||TEXTS[x.text].book&&!(x.s&&x.c&&x.z&&(x.l||x.text!=='mice'))) throw Error('Quote bank part missing: '+x.id); x.plain=x.t.replace(/\*\*/g,''); x.chars=x.c?x.c.split(','):[]; }
 }
