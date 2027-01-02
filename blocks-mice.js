@@ -13,19 +13,19 @@ Q fambly | The ranch gives men wages and a bed. It does not give them a life.
 E He and Lennie carry everything that they own in a rolled blanket, and sleep in the open (Section 1)
 W Steinbeck uses George to represent the migrant workers of the 1930s, who worked hard all their lives and owned nothing. After the Wall Street Crash, men travelled from ranch to ranch and never stayed long enough to make friends, so a clever man like George was still as poor as everybody else. We first see him walking to a new job with everything that he owns in a rolled blanket. He is “small and quick”, and he has to be, because he does the thinking for two people. When he describes the farm that they dream of, he says that they would no longer have to work “eleven hours a day”. He has counted the hours exactly, which shows how trapped he feels. Near the end he tells Lennie again about ranch workers who have “got no fambly”. Men like these had left home to find work, and nobody would notice if they disappeared. Steinbeck had worked on ranches himself as a young man, and he uses George to show that these men were not failures. They were ordinary people whom the system had used up.
 2 | Uses his power to protect | George’s only power is his cleverness, and he uses it to protect Lennie instead of himself.
-K Disability | so without George, Lennie would have been locked up or killed years ago.
+K The Great Depression | so George cannot let the boss find out that Lennie is a risk, or they will both lose their jobs.
 Q bull | George sells Lennie’s strength to the boss, because he knows that it is the only thing the boss will pay for.
 Q brush | He has a plan for when things go wrong. He is always thinking about how to keep Lennie safe.
 Q cage | George knows what would happen to Lennie without him. That is the weight that he carries.
 E He answers every question for Lennie, and the boss thinks that he must be stealing Lennie’s pay (Section 2)
 3 | Saved by friendship | George’s friendship with Lennie saves him from the loneliness that destroys the other men.
-K Migrant workers | so two friends who travelled together were so unusual that people were suspicious of them.
+K Soledad | so Steinbeck sets a story about two friends near a place that is named after what they are trying to escape.
 Q loneliest | He knows exactly what he would be without Lennie. That is why he stays.
 Q easy | George says cruel things when he is tired. His actions are always kinder than his words.
 Q future | He tells Lennie that they are different from the other men. He is trying to believe it himself.
 E He stops playing tricks on Lennie after Lennie nearly drowns for him in a river (Section 3)
 4 | Kills his friend and his dream | George ends Lennie’s life out of love, and his own dream dies at the same moment.
-K Lynching | so Curley’s mob would have given Lennie a slow and terrible death.
+K Disability | so being locked up for life was the best that Lennie could hope for if the men caught him alive.
 Q fatta | He tells the story one last time so that Lennie will die happy.
 Q never | Without Lennie there is no dream. It was never really about the land.
 Q hadda | Slim tells George that he had no choice. Steinbeck wants us to agree with him.
@@ -50,7 +50,7 @@ Q bull | The ranch wants his body and has no interest in his mind.
 Q cage | Society has only two places for Lennie, which are a cage and a grave.
 E Curley punches him again and again while Lennie stands with his hands at his sides (Section 3)
 3 | Depends on George | Lennie depends completely on George, and their friendship is all that he has in the world.
-K Migrant workers | so a friendship like theirs was rare, and Lennie was luckier than most of the men in the bunkhouse.
+K Steinbeck himself | so he shows that two men with no money and no home can mean everything to each other.
 Q lookafter | He trusts George without any doubt. That makes the ending more painful.
 Q leave | He says it to Crooks, who has nobody. Being sure of a friend makes Lennie richer than the other men.
 Q alone | He is not worried about Curley or the police. His only fear is that George will leave him.
@@ -112,13 +112,13 @@ Q tree | She is the weakest white person on the ranch, and she can still have hi
 Q nothing | He does not argue. He has learnt that silence keeps him alive.
 E Candy and Lennie are in the room, and neither of them is able to defend him (Section 4)
 3 | The loneliest man there | Crooks is the loneliest man on the ranch, because other people have decided that he must be alone.
-K Racism and segregation | so he sits by himself every night and can hear the other men laughing together.
+K Steinbeck himself | so he takes us into Crooks’s room, and lets a man whom nobody listens to speak for himself.
 Q somebody | It is the most honest sentence in the chapter. He is speaking about himself.
 Q nuts | Being alone has made him cruel. He frightens Lennie just to see someone else feel the same.
 Q books | He has done everything that an educated man can do to fill the silence, and it is not enough.
 E He lets Lennie stay because he is so pleased to have company, although he pretends to be annoyed (Section 4)
 4 | Afraid to hope | Crooks wants to believe in the dream, but the world has taught him that it is not meant for him.
-K The American Dream | although very few Black workers were ever able to buy land.
+K Migrant workers | and Crooks has seen hundreds of them arrive with the same dream and leave with nothing.
 Q heaven | He has seen hundreds of men with the same plan. He protects himself by not hoping.
 Q work | He wants it so much that he offers to work without pay.
 Q foolin | The dream lasts for a few minutes. At the end he is rubbing his back alone, just as he was at the start.
@@ -137,7 +137,7 @@ Q terrier | He comes into the bunkhouse looking for someone to hurt, and never f
 E He wears high-heeled boots, like his father, to show that he is not a working man (Section 2)
 W Steinbeck uses Curley to represent the people who owned everything in the 1930s, and who had done nothing to deserve it. About one American worker in four had no job by 1933, so the owner’s family could treat workers as they liked. Candy explains who Curley is by calling him “the boss’s son”, and he says it as a warning. The title matters more than the man, because without his father Curley would be nobody. He wears high-heeled boots to show that he does not do manual work, and perhaps to look taller. Candy also says that Curley “hates big guys”, and the verb “hates” suggests that his anger comes from jealousy. When he attacks Lennie, he is compared with a “terrier”, which is a little dog that picks fights to look big. Steinbeck shows that Curley is weak inside. He has land, money and a wife, and he still feels small. This makes him dangerous, because he has the power to punish other people for the way that he feels. Steinbeck wants his readers to ask why such a man should be in charge of anybody.
 2 | Bullies those who can’t fight back | Curley uses his power to hurt people who cannot fight back, and it only makes him look weak.
-K The Great Depression | so workers put up with his violence, because hitting him would cost them their jobs.
+K Migrant workers | so the men never join together to stand up to Curley.
 Q bleated | He chooses a man who is smiling and does not want to fight. That is what a coward does.
 Q fish | The bully becomes the victim in a few seconds. His power was only ever his father’s name.
 Q guts | He chooses a slow and painful death for Lennie. He is thinking of his hand as well as his wife.
@@ -168,13 +168,13 @@ Q jail | George blames her for the danger, although Curley’s temper causes mos
 E The men stop talking or look away each time she comes in (Sections 2 and 4)
 W Steinbeck uses Curley’s wife to represent women in the 1930s, who were judged by their looks and by the men they married. Women had few jobs and depended on their husbands, so a wife who talked to other men was quickly called immoral. Steinbeck never tells us her name. She is only “Curley’s wife”, and the apostrophe shows that she belongs to somebody else. Before she appears, Candy tells George that she has “got the eye”, which means that she flirts. We hear this gossip before we meet her, so Steinbeck tricks us into judging her as quickly as the men do. When she stands in the doorway in her red shoes and heavy make-up, George warns Lennie to keep away from her and calls her “jail bait”. The word “bait” describes her as part of a trap, when in fact she is the one who is trapped. In Section 5 she finally explains her life to Lennie, and we realise that nobody had ever asked. Steinbeck makes his readers feel guilty, because we have treated her in the same way as everybody else.
 2 | A victim who becomes a bully | Curley’s wife has almost no power, so she uses the little that she has against people who are even weaker.
-K Lynching | so she knows that her threat to Crooks could really kill him.
+K Racism and segregation | so even a woman whom nobody respects has power over a Black man.
 Q bindle | The men have avoided her since she arrived, so she looks for somebody below her to insult.
 Q place | Being a wife gives her no power over Curley, but being white gives her power over Crooks.
 Q right | She asks for the same right as Crooks does. Nobody on this ranch gives it to either of them.
 E She finds out the truth about Curley’s hand, and uses it to tease the men (Section 4)
 3 | Lonely inside her marriage | Curley’s wife is married, and she is as lonely as any of the ranch workers.
-K Women | so if she left Curley, she would have nothing to live on.
+K The Great Depression | so a wife who left her husband had little chance of finding work and looking after herself.
 Q lonelywife | She says plainly what she wants. It is company, and not trouble.
 Q madeup | The men notice the make-up, and nobody asks why she needs attention.
 Q nicefella | She is telling a secret to a man who is not really listening. It shows how desperate she is.
@@ -192,20 +192,20 @@ N mice-slim,mice-power
 A Slim is the best man on the ranch. He is strong and kind at the same time, but even he cannot change the world that he lives in.
 Z Slim shows what people could be like, and his sadness at the end shows that one good man is not enough.
 1 | Respect that is earned | Steinbeck uses Slim to represent the kind of leader that people should have, because his power comes from skill and kindness.
-K The Great Depression | and a skilled man like Slim was one of the few who felt safe.
+K Steinbeck himself | so Slim shows us how he thought that ranch workers should be treated.
 Q prince | Steinbeck shows that respect can be earned, and that it does not depend on money.
 Q majesty | Curley owns the land and walks like a fighter. Slim owns nothing and walks like a king.
 Q understand | He is wise as well as strong. In this world that is very rare.
 E The men stop what they are doing and listen when he speaks (Section 2)
-W Steinbeck uses Slim to represent the kind of leader that people should have, because his power comes from skill and kindness. About one American worker in four had no job by 1933, and a skilled man like Slim was one of the few who felt safe. Steinbeck calls him “the prince of the ranch”. This is surprising, because he is only a worker and the real owner is the boss, but it shows that the men have chosen him as their leader. He “moved with a majesty”, which is a word for a king, and Steinbeck gives it to a man who drives mules. Curley comes into the same bunkhouse ready to fight, and the difference between them is clear at once. Slim also has “understanding beyond thought”, so he knows what people feel without being told. George trusts him on the first evening and tells him what happened in Weed. Steinbeck uses Slim to show what people could be like if they were not so afraid. He proves that it is possible to be strong and gentle at the same time, and he makes Curley look even smaller.
+W Steinbeck uses Slim to represent the kind of leader that people should have, because his power comes from skill and kindness. Steinbeck worked on ranches himself as a young man, and Slim shows us how he thought that ranch workers should be treated. Steinbeck calls him “the prince of the ranch”. This is surprising, because he is only a worker and the real owner is the boss, but it shows that the men have chosen him as their leader. He “moved with a majesty”, which is a word for a king, and Steinbeck gives it to a man who drives mules. Curley comes into the same bunkhouse ready to fight, and the difference between them is clear at once. Slim also has “understanding beyond thought”, so he knows what people feel without being told. George trusts him on the first evening and tells him what happened in Weed. Steinbeck uses Slim to show what people could be like if they were not so afraid. He proves that it is possible to be strong and gentle at the same time, and he makes Curley look even smaller.
 2 | Protects the weak | Slim is the only person on the ranch who uses his power to protect people who are weaker than he is.
-K The Great Depression | so Curley could have had both men sacked at once, and they might not have found work again.
+K Disability | but Slim can see that Lennie is not cruel, and he makes sure that Lennie keeps his job.
 Q word | He never has to shout. People accept his judgement because he is fair.
 Q machine | He saves George and Lennie’s jobs with one quiet sentence.
 Q hates | Everyone knows what Curley is like. Slim is the only one who stands up to him.
 E He warns Curley that everyone will laugh at him if he tries to get Lennie sacked (Section 3)
 3 | Understands friendship | Slim understands loneliness better than anyone, so he sees how precious George and Lennie’s friendship is.
-K Migrant workers | so most of the men had stopped caring about each other.
+K The Great Depression | so most of the men looked after themselves and did not trust each other.
 Q scared | He is the only man who asks why people are so lonely. The others simply accept it.
 Q string | The boss was suspicious of their friendship. Slim admires it.
 Q eatin | Carlson does not understand grief. Slim does, and he leads George away without needing to explain.

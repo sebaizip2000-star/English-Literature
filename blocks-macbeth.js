@@ -17,12 +17,12 @@ Q stars | He is ashamed of his ambition, and he keeps it. That is how we know he
 Q vaulting | He has just listed every reason not to do it. Ambition is the only thing on the other side.
 Q dagger | The vision leads him towards Duncan’s room. He follows it, so the choice is still his.
 3 | Becomes a tyrant | To keep his power Macbeth has to go on killing, and he turns from a hero into a tyrant.
-K Divine right of kings | so a king who had stolen the crown could never feel safe.
+K Banquo’s family | so when Macbeth has Banquo murdered, he is attacking the family of the real king.
 Q crown | He has killed a good man so that Banquo’s children can be kings.
 Q stepped | He chooses to go on. Evil has become a habit, and it gets easier.
 Q edge | The first murder took him an act to decide on. This one takes him a moment.
 4 | Guilt, then emptiness | Macbeth is punished by his own mind, first with guilt and then with the feeling that life means nothing.
-K The Great Chain of Being | so the audience expected a man who broke God’s order to be destroyed.
+K Divine right of kings | so the audience expected Macbeth to suffer for it, in his mind as well as in battle.
 Q neptune | In battle blood made him a hero. Now he cannot bear to see it on his hands.
 Q scorpions | He has everything that the Witches promised, and he is more unhappy than before.
 Q shadow | The crown that he killed for is worth nothing to him, and nor is his own life.
@@ -39,7 +39,7 @@ Q serpent | She understands evil completely. She knows that it works best when i
 Q spirits | She wants to control her husband’s mind, and in this society a wife was meant to obey.
 W At the start Lady Macbeth is powerful and dangerous, because she gives up everything that a woman was expected to be. In Jacobean times women were expected to be gentle and to obey their husbands, so a wife who asked to be cruel would have shocked the audience. When she hears that Duncan is coming, she calls on spirits to “unsex me here”. This is an imperative, so she is giving orders to demons, and it makes her sound like a fourth witch. The verb “unsex” shows that she thinks a woman is too kind to kill. She also plans to “pour my spirits” into her husband’s ear. The image suggests poison, and it shows that she wants to control his mind. When he arrives she tells him to “look like the innocent flower, but be the serpent under’t”. Shakespeare contrasts a harmless flower with a deadly snake, and the serpent would remind a Christian audience of the one that tempted Eve. Shakespeare makes her frightening so that her collapse at the end is a surprise. Nobody can simply choose to stop being human.
 2 | Pushes him into murder | Lady Macbeth is even more ambitious than her husband, and she pushes him into murder by attacking his manhood.
-K Manhood | so the worst thing that she could say to a soldier was that he was a coward.
+K The Great Chain of Being | and a husband was placed above his wife, so a wife who gives the orders is already breaking the rules.
 Q screw | She is sure that they cannot fail. Courage without a conscience is what destroys them both.
 Q durst | He has just said no to the murder. She makes him say yes in about fifty lines.
 Q brains | She asked to have her kindness taken away, and here she tries to prove that it is gone.
@@ -87,13 +87,13 @@ N mac-good,mac-witches
 A Banquo is what Macbeth could have been. He hears the same Witches and feels the same temptation, and he does not act on it.
 Z Banquo loses his life but keeps his honour, and his family inherits the crown that Macbeth killed for.
 1 | Macbeth’s better half | Banquo is Macbeth’s equal in battle, and he shows us the man that Macbeth could have been.
-K Banquo’s family | so Shakespeare had to make him a noble man.
+K Manhood | and Banquo fights as bravely as Macbeth, so he deserves just as much respect.
 Q lesser | Macbeth has a greater title, and Banquo has a better heart.
 Q royalty | It is Macbeth who says this. He knows that his friend is the better man.
 Q inhab | He asks the Witches questions and keeps his distance. He thinks before he believes.
-W Banquo is Macbeth’s equal in battle, and he shows us the man that Macbeth could have been. King James believed that he was descended from Banquo, so Shakespeare had to make him a noble man. The Witches greet him as “lesser than Macbeth, and greater”. This paradox sounds impossible at first, but the play explains it, because Banquo has less power and much more goodness. When he first sees the Witches, he says that they “look not like the inhabitants o’ the earth”. He is careful, and he describes them as something unnatural, while Macbeth wants to hear more. Later Macbeth himself admits that he is afraid of Banquo’s “royalty of nature”. This is ironic, because Macbeth is wearing the crown and Banquo is the one who seems like a king. The noun “nature” suggests that Banquo was born with this quality, and that it cannot be stolen. Shakespeare uses Banquo as a foil. Both men are brave, both men hear a prophecy, and only one of them becomes a murderer, so we cannot blame everything on the Witches.
+W Banquo is Macbeth’s equal in battle, and he shows us the man that Macbeth could have been. Men were admired for courage in battle, and Banquo fights as bravely as Macbeth, so he deserves just as much respect. The Witches greet him as “lesser than Macbeth, and greater”. This paradox sounds impossible at first, but the play explains it, because Banquo has less power and much more goodness. When he first sees the Witches, he says that they “look not like the inhabitants o’ the earth”. He is careful, and he describes them as something unnatural, while Macbeth wants to hear more. Later Macbeth himself admits that he is afraid of Banquo’s “royalty of nature”. This is ironic, because Macbeth is wearing the crown and Banquo is the one who seems like a king. The noun “nature” suggests that Banquo was born with this quality, and that it cannot be stolen. Shakespeare uses Banquo as a foil. Both men are brave, both men hear a prophecy, and only one of them becomes a murderer, so we cannot blame everything on the Witches.
 2 | Tempted, but resists | Banquo is tempted as well, but he resists, and this proves that Macbeth had a choice.
-K Heaven and hell | so Banquo prays for help when bad thoughts come to him.
+K Witchcraft | so Banquo is right to be afraid of what the Witches want.
 Q darkness | He gives the best advice in the play, and he is talking to Macbeth when he says it.
 Q cursed | He tells God about his temptation. Macbeth tries to hide his from heaven.
 Q allegiance | He would like to be rewarded, but not if it costs him his honour.
@@ -125,12 +125,12 @@ Q bleed | He weeps for his country. Macbeth never mentions what he has done to i
 Q tyrant | Everybody else is too frightened to say it. Macduff says it aloud.
 Q villain | Macbeth gave up his soul for Scotland. Macduff would not do it for the whole world.
 3 | His family pays the price | Macbeth has Macduff’s family murdered, and Macduff’s grief shows us what violence really costs.
-K Manhood | but Macduff shows that a brave man can also weep.
+K Heaven and hell | so Macduff prays for his family, and the audience expects Macbeth to pay for their murder.
 Q wren | Lady Macduff is the mother that Lady Macbeth refused to be.
 Q pretty | These victims are children. There is nothing brave about killing them.
 Q feel | Good men feel the pain that violence causes. That is the difference between Macduff and Macbeth.
 4 | Brings justice | Macduff kills Macbeth for justice and not for himself, so his violence sets Scotland free.
-K Divine right of kings | so fighting against a false king was the right thing to do.
+K The Gunpowder Plot | so an audience in 1606 was glad to see a man who had killed his king lose his own head.
 Q hound | In Act 1 Macbeth was the hero who killed a traitor. Now he is the traitor.
 Q voice | He does not enjoy killing. He has a job to do, and he does it.
 Q timefree | He could have taken the crown himself. He gives it straight to Malcolm.

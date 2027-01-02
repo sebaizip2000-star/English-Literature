@@ -25,28 +25,28 @@ macbeth:{top:['Who are they at the start?','What does ambition do to them?','Wha
  witches:['Who are the Witches at the start?','How do the Witches use ambition?','What do the Witches do once Macbeth has power?','What price is paid in the end?'],kings:['Who is Duncan at the start?','How does Macbeth’s ambition affect Duncan?','What does Duncan suffer for Macbeth’s power?','What price is paid in the end?'],macduff:['Who is Macduff at the start?','Is Macduff tempted by power?','What does Macduff suffer for Macbeth’s power?','What price is paid in the end?']}};
 // Key context: fact | what to say about it
 const CONTEXT={mice:`
-The Great Depression | After the Wall Street Crash of 1929, about one worker in four had no job by 1933. Men were terrified of being sacked.
-Migrant workers | Men travelled from ranch to ranch and never stayed long enough to make friends.
-The American Dream | This was the belief that anybody could succeed through hard work. For the poor it was almost impossible.
-Racism and segregation | Black people were kept apart from white people, by law in some places and by custom in others.
-Lynching | In the 1931 Scottsboro case, nine Black teenagers were falsely accused by two white women. Mobs also murdered Black people, and were rarely punished.
-Women | Women had few jobs and depended on their husbands. A wife was expected to stay at home and obey.
-Old age | The first monthly state pensions were not paid until 1940, and an old worker without savings could starve.
-Disability | There was little help, and many disabled people were locked in institutions.
-Hollywood | Films were a cheap escape in the 1930s, and they sold a dream of fame.
-Soledad | This is a real town in California. Its name is Spanish for loneliness.
-Steinbeck himself | He worked on ranches in California as a young man. He knew this life, and he wrote the novel to make readers care about it.`,
+The Great Depression | After the Wall Street Crash of 1929, about **one worker in four** had no job by 1933. Men were terrified of being sacked.
+Migrant workers | Men travelled **from ranch to ranch** and never stayed long enough to make friends.
+The American Dream | This was the belief that anybody could succeed through **hard work**. For the poor it was almost **impossible**.
+Racism and segregation | Black people were **kept apart** from white people, by **law** in some places and by custom in others.
+Lynching | In the 1931 **Scottsboro** case, nine Black teenagers were **falsely accused** by two white women. Mobs also murdered Black people, and were rarely punished.
+Women | Women had **few jobs** and depended on their husbands. A wife was expected to **stay at home** and obey.
+Old age | The first monthly state **pensions** were not paid until **1940**, and an old worker without savings could starve.
+Disability | There was little help, and many disabled people were **locked in institutions**.
+Hollywood | Films were a **cheap escape** in the 1930s, and they sold a dream of **fame**.
+Soledad | This is a real town in California. Its name is Spanish for **loneliness**.
+Steinbeck himself | He **worked on ranches** in California as a young man. He knew this life, and he wrote the novel to make readers care about it.`,
 macbeth:`
-Divine right of kings | People believed that God chose the king. Killing him was a sin against God.
-King James I | James became king of England in 1603, and the play was written in about 1606 to please him.
-The Gunpowder Plot | In 1605 a group of Catholics tried to blow up the king and Parliament.
-Witchcraft | King James had written a book about witches, and most people believed that they were real.
-The Great Chain of Being | God put everything in order, with the king above his people. Breaking the order brings chaos.
-Women | Women were expected to be gentle and to obey their husbands.
-Heaven and hell | People believed that a sinner who did not repent would go to hell for ever.
-Banquo’s family | King James believed that he was descended from Banquo.
-Equivocation | This means telling the truth in a way that deceives people. It is how the Witches trick Macbeth.
-Manhood | Men were admired for courage in battle.`};
+Divine right of kings | People believed that **God chose the king**. Killing him was a **sin** against God.
+King James I | James became king of England in **1603**, and the play was written in about **1606** to please him.
+The Gunpowder Plot | In **1605** a group of Catholics tried to **blow up** the king and Parliament.
+Witchcraft | King James had written a **book about witches**, and most people believed that they were **real**.
+The Great Chain of Being | God put everything **in order**, with the king above his people. Breaking the order brings **chaos**.
+Women | Women were expected to be **gentle** and to **obey** their husbands.
+Heaven and hell | People believed that a sinner who did **not repent** would go to **hell** for ever.
+Banquo’s family | King James believed that he was **descended** from Banquo.
+Equivocation | This means telling the **truth** in a way that **deceives** people. It is how the Witches trick Macbeth.
+Manhood | Men were admired for **courage in battle**.`};
 const Plans=(()=>{
 const SRC={mice:BLOCKS_MICE,inspector:BLOCKS_INSPECTOR,macbeth:BLOCKS_MACBETH}, PRE={mice:'mice-',inspector:'ins-',macbeth:'mac-'}, sec={mice:3,inspector:4,macbeth:5}, marks={mice:40,inspector:30,macbeth:30};
 const ps={}, uses={}, facts={}, blocks={}, mixes={}, books=Object.keys(SRC), low=s=>s[0].toLowerCase()+s.slice(1);
@@ -57,7 +57,7 @@ for(const b of books){ const [chars,rest]=SRC[b].split('=== THEMES'), [themes,mi
  for(const [h,...L] of chunk(chars)){ const [id,name,who]=h.split(' | '), key=b+'/'+id, p={key,book:b,id,kind:'c',name,who,q:`How does ${{mice:'Steinbeck',inspector:'Priestley',macbeth:'Shakespeare'}[b]} present ${name.replace(/^The /,'the ')}${b==='inspector'?'':` in *${BOOKS[b][0]}*`}?`,paras:[]}, own=[]; let c;
   for(const l of L){ const k=l[0], t=l.slice(2); if(!t) continue;
    if(/^[1-4] \| /.test(l)){ const [n,label,point]=l.split(' | '); own.push(c={id:`${id}-${n}`,key:`${b}-${id}-${n}`,n:+n,label,point,char:p,ask:(ASK[b][id]||ASK[b].q)[n-1].replace('{}',name.replace(/^The /,'the ')),quotes:[]}); blocks[c.key]=c; }
-   else if(k==='K'){ const [n,tie]=t.split(' | '),F=facts[b].find(x=>x.n===n); if(!F||!tie) throw Error(key+' context '+n); c.fact=F; c.ctx={n,t:F.t.replace(/\.$/,'')+', '+tie}; }
+   else if(k==='K'){ const [n,tie]=t.split(' | '),F=facts[b].find(x=>x.n===n); if(!F||!tie) throw Error(key+' context '+n); c.fact=F; c.ctx={n,t:F.t.replace(/\.$/,'')+', '+tie,fact:F.t,tie}; }
    else if(k==='Q'){ const [id,x]=t.split(' | '), e=QUOTE[PRE[b]+id]; if(!e||!x) throw Error(key+' quote '+id); c.quotes.push({e,x,n:b==='mice'?[e.p,e.l,x]:[e.m,e.z.replace(/^([^:]+):/,'**“$1”:**'),x]}); }
    else if(k==='E') c.E=t; else if(k==='W'){ if(!t.startsWith(c.point)) throw Error(c.key+' model'); c.W=t; } else common(p,k,t); }
   if(own.length!==4||own.some((c,i)=>c.n!==i+1||c.quotes.length!==3||(b!=='inspector')!==!!c.ctx||(b==='mice')!==!!c.E)) throw Error('Blocks '+key);
@@ -77,13 +77,13 @@ const press=(sel,f)=>{const el=$(sel);if(el)el.onclick=e=>{const b=e.target.clos
 
 // ---- The map of one book: characters down the side, the same four questions along the top
 function home(app){ const P=all(book), C=P.filter(p=>p.kind==='c'), T=P.filter(p=>p.kind==='t'), A=ASK[book], on=ps[lit[book]], n=countL(book), story=SPEC.flatMap(s=>s.subs).find(s=>s.id===STORY[book]);
- const cell=x=>{const i=on?on.paras.findIndex(y=>y.key===x.key):-1;return `<a class="mcell${learnt(x)?' ok':''}${i>=0?' lit':on?' dim':''}" href="#${url(x.char)}-${x.n}"><small>${A.top[x.n-1]}</small>${i>=0?`<b class="mno">${i+1}</b>`:''}<span>${x.label}</span>${learnt(x)?'<i aria-label="learnt">✓</i>':''}</a>`;};
+ const cell=x=>{const i=on?on.paras.findIndex(y=>y.key===x.key):-1;return `<a class="mcell${learnt(x)?' ok':''}${i>=0?' lit':on?' dim':''}" href="#${url(x.char)}-${x.n}"><small>${A.top[x.n-1]}</small>${i>=0?`<b class="mno pn${i+1}">${i+1}</b>`:''}<span>${x.label}</span>${learnt(x)?'<i aria-label="learnt">✓</i>':''}</a>`;};
  app.innerHTML=`<div class="band"><div><h1>${BOOKS[book][0]}</h1><p>Every character answers the same four questions. Learn those answers, and you have learnt the theme essays as well.</p></div></div><div class="wrap plix"><div class="pick" id="pbk" role="group" aria-label="Book">${books.map(b=>`<button data-b="${b}" aria-pressed="${b===book}">${BOOKS[b][0]}</button>`).join('')}<button data-b="">Poems</button></div>
  <p class="tlink"><b>First:</b> <a href="#${story.id}-learn">The story</a> · <a href="#plans-${book}-intro">Introduction</a>${CONTEXT[book]?` · <a href="#plans-${book}-context">Key context</a>`:''} <b>Then:</b> <a href="#plans-${book}" data-to="map1">Characters</a> · <a href="#plans-${book}-themes" data-to="map2">Themes</a> · <a href="#gym-choose-${book}">Quote gym</a></p>
  <section id="map1"><h2>Characters</h2><p>Each box is one paragraph, with a point, three quotes and ${book==='inspector'?'three notes on each quote':'a piece of context'}. Read <b>across</b> a row for a character essay. Most themes run <b>down</b> a column.</p>
  <div class="litbar"><span id="litl">Show me a theme:</span><div class="pick" id="plit" role="group" aria-labelledby="litl">${T.map(p=>`<button data-k="${p.key}" aria-pressed="${p===on}">${p.name}</button>`).join('')}</div></div>
  <p class="litsay" aria-live="polite">${on?`<b>${on.name}</b> uses the four numbered boxes. <a href="#${url(on)}">Open this essay</a>`:''}</p>
- <div class="cmap"><div class="mrow mtop" aria-hidden="true"><span></span>${A.top.map((q,i)=>`<span><b>${i+1}</b> ${q}</span>`).join('')}</div>${C.map(p=>`<div class="mrow"><a class="mname" href="#${url(p)}"><b>${p.name}</b><small>${best(p)!=null?`Test ${best(p)}%`:'Whole essay'}</small></a>${p.paras.map(x=>cell(x)).join('')}</div>`).join('')}<div class="mrow mfoot"><span>Useful for</span>${A.theme.map(x=>`<span>${x}</span>`).join('')}</div></div>
+ <div class="cmap"><div class="mrow mtop" aria-hidden="true"><span></span>${A.top.map((q,i)=>`<span><b class="pn${i+1}">${i+1}</b> ${q}</span>`).join('')}</div>${C.map(p=>`<div class="mrow"><a class="mname" href="#${url(p)}"><b>${p.name}</b><small>${best(p)!=null?`Test ${best(p)}%`:'Whole essay'}</small></a>${p.paras.map(x=>cell(x)).join('')}</div>`).join('')}<div class="mrow mfoot"><span>Useful for</span>${A.theme.map(x=>`<span>${x}</span>`).join('')}</div></div>
  <details class="how"><summary>Why these four questions?</summary><ul>${A.top.map((q,i)=>`<li><b>${q}</b> It comes ${['first','second','third','last'][i]} ${A.why[i]}.</li>`).join('')}</ul></details></section>
  <section id="map2"><h2>Themes</h2><p>You do not need to learn these separately. Each one is four boxes from the map with a new first sentence.</p><div class="thl">${T.map(p=>`<a href="#${url(p)}"><b>${p.name}</b><span>${p.paras.map(x=>`${short(x.char)} ${x.n}`.replace(/ /g,' ')).join(' + ')}</span><small>${doneN(p)} of 4 learnt${best(p)!=null?` · Test ${best(p)}%`:''}</small></a>`).join('')}<a class="anyq" href="#plans-${book}-questions"><b>Any other question</b><span>Look up a question, and see which four paragraphs answer it.</span></a></div></section>
  <p class="gn">${n} of ${total(book)} paragraphs learnt. ${rules[book]}</p></div>`;
@@ -106,14 +106,14 @@ const card=(p,u,i)=>`<div class="pq${i?'':' first'}"><p class="qw">${say(u.e)}${
 const ctx=x=>x.ctx?`<div class="ctx"><b>Context: ${x.ctx.n}</b><p>${inline(x.ctx.t)}</p></div>`:'',
  lead=(p,x)=>p.kind==='c'?inline(x.point):`<mark>${inline(x.point)}</mark>`,
  from=(p,x)=>p.kind==='c'?'':`<p class="from">Everything below is the paragraph from <a href="#${url(x.char)}-${x.n}">${x.char.name}, question ${x.n}</a>. Only the first sentence changes.</p>`,
- head=(p,x,i)=>`<div class="ph"><span>${i+1}</span><div><p class="askq">${p.kind==='c'?x.ask:x.char.name}</p><h2>${lead(p,x)}</h2></div></div>`,
+ head=(p,x,i)=>`<div class="ph"><span class="pn${i+1}">${i+1}</span><div><p class="askq">${p.kind==='c'?x.ask:x.char.name}</p><h2>${lead(p,x)}</h2></div></div>`,
  alsoIn=(p,x)=>{const o=(uses[x.quotes[0].e.id]||[]).filter(u=>u.p!==p&&u.p.kind==='t'&&u.p.paras[u.i].key===x.key).map(u=>u.p);return p.kind==='c'&&o.length?`<p class="from">You can use this paragraph again in: ${o.map(q=>`<a href="#${url(q)}-${q.paras.findIndex(y=>y.key===x.key)+1}">${q.name}</a>`).join(', ')}.</p>`:'';},
  para=(p,i)=>{const x=p.paras[i];return `<section class="para">${head(p,x,i)}${from(p,x)}${ctx(x)}<div class="pqs">${x.quotes.map((u,j)=>card(p,u,j)).join('')}</div>${x.E?`<p class="ev"><b>If you forget the quotes:</b> ${inline(x.E)}</p>`:''}${alsoIn(p,x)}</section>`;};
 const introOf=(b,slot)=>inline(INTRO[b].replace('{}',`<mark>${slot}</mark>`));
 const hide=sel=>$$(sel).forEach(x=>{x.classList.add('hid');x.tabIndex=0;x.setAttribute('role','button');x.setAttribute('aria-label','Hidden. Press to show');const f=()=>{x.classList.remove('hid');x.removeAttribute('aria-label');x.removeAttribute('role');x.removeAttribute('tabindex');};x.onclick=f;x.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f();}};});
 
 function whole(app,p){ const theme=p.kind==='t', w=p.paras.find(x=>x.W);
- frame(app,p,'',`<div class="plbar"><div class="pick" id="plv" role="group" aria-label="View">${[['full','Everything'],['bones','Points and quotes'],['test','Cover it up']].map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===view}">${t}</button>`).join('')}</div><a class="golink" href="#gym-${p.key.replace('/','-')}">Drill these quotes</a><span>${inline(p.q)} ${marks[p.book]} marks, 45 minutes.</span></div><div data-v="${view}">
+ frame(app,p,'',`<div class="plbar"><div class="pick" id="plv" role="group" aria-label="View">${[['full','Everything'],['bones','Points and quotes'],['test','Cover it up']].map(([k,t])=>`<button data-v="${k}" aria-pressed="${k===view}">${t}</button>`).join('')}</div><a class="golink" href="#gym-${p.key.replace('/','-')}">Drill these quotes</a><a class="golink" href="#gym-order-${p.key.replace('/','-')}">Fill it in, in order</a><span>${inline(p.q)} ${marks[p.book]} marks, 45 minutes.</span></div><div data-v="${view}">
  <p class="arg"><b>Introduction</b> ${introOf(p.book,p.slot)} <span class="ans">${inline(p.A)}</span></p>${[0,1,2,3].map(i=>para(p,i)).join('')}<p class="arg"><b>Last sentence, if you have time</b> ${inline(p.Z)}</p>
  ${theme&&w?`<section class="wout"><h2>See how little you have to change</h2><p>This is the paragraph from ${w.char.name}, question ${w.n}. Only the coloured sentence is new.</p><p class="model"><mark>${inline(w.point)}</mark>${inline(w.w.slice(w.point.length))}</p></section>`:''}
  <section class="wout"><h2>Past questions this answers</h2><ul>${p.L.map(l=>`<li>${l}</li>`).join('')}</ul><p>If the question is worded differently, put its words into the first sentence of every paragraph. <a href="#plans-${p.book}-questions">See every question</a></p></section>
@@ -150,15 +150,15 @@ function paragraph(app,p,i){ const x=p.paras[i], at=String(i+1); let s=0;
 
 // ---- The whole essay: the four points, then every quote into its paragraph
 function test(app,p){ let Q=mix(p.paras.flatMap((x,i)=>x.quotes.map(u=>({u,i})))), n=0, ok=0, bad=[];
- const start=()=>{ const b=best(p); frame(app,p,'test',`<h2>First, the skeleton</h2><p>Say the four points aloud, and then uncover them. If you know these four sentences, you can start the essay.</p><ol class="skel">${p.paras.map(x=>`<li><small>${p.kind==='c'?x.ask:x.char.name}</small><span>${x.point}</span></li>`).join('')}</ol><h2>Then, the quotes</h2><p>Put all twelve quotes into the right paragraph.${b!=null?` Your best score is <b>${b}%</b>.`:''}</p><div class="ctl"><button class="main" id="tgo">Start</button></div><h2>Learn the words</h2><p>The gym will teach you only the quotes in this essay, one paragraph at a time. You can also be tested on all twelve at once.</p><p><a class="golink" href="#gym-${p.key.replace('/','-')}">Learn these quotes</a> <a class="golink" href="#gym-all-${p.key.replace('/','-')}">Test me on all twelve</a></p>`); hide('.skel li span'); $('#tgo').onclick=ask; };
+ const start=()=>{ const b=best(p); frame(app,p,'test',`<h2>First, the skeleton</h2><p>Say the four points aloud, and then uncover them. If you know these four sentences, you can start the essay.</p><ol class="skel">${p.paras.map(x=>`<li><small>${p.kind==='c'?x.ask:x.char.name}</small><span>${x.point}</span></li>`).join('')}</ol><h2>Then, the quotes</h2><p>Put all twelve quotes into the right paragraph.${b!=null?` Your best score is <b>${b}%</b>.`:''}</p><div class="ctl"><button class="main" id="tgo">Start</button></div><h2>Learn the words</h2><p>The gym will teach you only the quotes in this essay, one paragraph at a time. You can also be tested on all of them at once, or fill the essay in from paragraph 1 to paragraph 4.</p><p><a class="golink" href="#gym-${p.key.replace('/','-')}">Learn these quotes</a> <a class="golink" href="#gym-all-${p.key.replace('/','-')}">${p.book==='inspector'?'Test me on all twelve':'Test me on everything'}</a> <a class="golink" href="#gym-order-${p.key.replace('/','-')}">Fill the essay in, in order</a></p>`); hide('.skel li span'); $('#tgo').onclick=ask; };
  const ask=()=>{ const {u,i}=Q[n]; frame(app,p,'test',`<div class="track"><i style="width:${n/12*100}%"></i></div><p class="by">Quote ${n+1} of 12. Which paragraph does it belong in?</p><blockquote>${say(u.e)}</blockquote><div class="opts">${p.paras.map((x,j)=>`<button data-j="${j}">${p.kind==='c'?`<small>${x.ask}</small>`:`<small>${x.char.name}</small>`}${x.point}</button>`).join('')}</div><div id="pfb" aria-live="polite"></div>`);
   press('.opts',b=>{const y=+b.dataset.j===i;$$('.opts button').forEach(z=>{z.disabled=true;if(+z.dataset.j===i)z.classList.add('right');});if(y)ok++;else{b.classList.add('wrong');bad.push(Q[n]);}$('#pfb').innerHTML=`<p class="why"><span class="${y?'good':'miss'}">${y?'Yes.':'Not this time.'}</span> ${inline(u.x)}</p><button class="main" id="tnx">${n<11?'Next quote':'See your score'}</button>`;$('#tnx').onclick=()=>{n++;n<12?ask():end();};$('#tnx').focus({preventScroll:true});}); };
  const end=()=>{ const pc=Math.round(ok/12*100); if(!(best(p)>=pc)) Store.save('blocks',{['test:'+p.key]:pc}); frame(app,p,'test',`<p class="stem">You placed ${ok} out of 12.</p>${bad.length?`<p>Look at these again:</p><ul>${bad.map(({u,i})=>`<li><b>${say(u.e)}</b> Paragraph ${i+1}: ${p.paras[i].point}</li>`).join('')}</ul>`:'<p>Every quote is in the right place.</p>'}<div class="ctl"><button class="main" id="tag">Take it again</button><a class="golink" href="#gym-${p.key.replace('/','-')}">Learn the words in the gym</a></div>`); $('#tag').onclick=()=>test(app,p); };
  start(); }
 
-function context(app){ app.innerHTML=`<div class="band topic"><div><p class="crumb"><a href="#plans-${book}">${BOOKS[book][0]}</a></p><h1>Key context</h1><p>Learn these ${facts[book].length} facts. Put at least one in every paragraph, next to the point that it explains.</p></div></div><div class="wrap plan1"><div class="ctl"><button id="chd">Cover the facts</button></div><div class="plctx">${facts[book].map(f=>`<article><h2>${f.n}</h2><p class="cf">${inline(f.t)}</p><p class="by"><b>Use it for:</b> ${f.at.length?[...new Set(f.at)].map(p=>`<a href="#${url(p)}">${p.name}</a>`).join(', '):'any essay'}</p></article>`).join('')}</div></div>`; $('#chd').onclick=()=>hide('.cf'); }
+function context(app){ app.innerHTML=`<div class="band topic"><div><p class="crumb"><a href="#plans-${book}">${BOOKS[book][0]}</a></p><h1>Key context</h1><p>Learn these ${facts[book].length} facts. Put at least one in every paragraph, next to the point that it explains.</p></div></div><div class="wrap plan1"><div class="ctl"><a class="golink solid" href="#gym-context-${book}">Test me on the context</a><button id="chd">Cover the facts</button></div><div class="plctx">${facts[book].map(f=>`<article><h2>${f.n}</h2><p class="cf">${inline(f.t)}</p><p class="by"><b>Use it for:</b> ${f.at.length?[...new Set(f.at)].map(p=>`<a href="#${url(p)}">${p.name}</a>`).join(', '):'any essay'}</p></article>`).join('')}</div></div>`; $('#chd').onclick=()=>hide('.cf'); }
 
-return {hide,story:b=>STORY[b],ps,uses,blocks,books,learnt,countL,total,quotesOf,best,all,for:id=>Object.values(ps).filter(p=>p.N.includes(id)),url,
+return {hide,facts,story:b=>STORY[b],ps,uses,blocks,books,learnt,countL,total,quotesOf,best,all,for:id=>Object.values(ps).filter(p=>p.N.includes(id)),url,
  pages:()=>[...books.flatMap(b=>['plans-'+b,`plans-${b}-intro`,`plans-${b}-questions`,`plans-${b}-themes`,...(CONTEXT[b]?[`plans-${b}-context`]:[])]),...Object.values(ps).flatMap(p=>TABS.map(([k])=>url(p)+(k?'-'+k:'')))],
  name:h=>{const m=h.match(/^plans-(mice|inspector|macbeth)-(.+?)(?:-(intro|test|[1-4]))?$/), p=m&&ps[m[1]+'/'+m[2]];return p?p.name:BOOKS[h.split('-')[1]]?.[0]||'Essay plans';},
  draw(app,h){ const m=h.match(/^plans-(mice|inspector|macbeth)(?:-(.+))?$/); if(m) book=m[1]; app.dataset.sec=sec[book]; const r=m?.[2]; if(!r) return home(app); if(r==='themes'){ home(app); return $('#map2').scrollIntoView(); } if(r==='intro') return intro(app); if(r==='questions') return questions(app); if(r==='context'&&CONTEXT[book]) return context(app);
