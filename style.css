@@ -308,3 +308,4 @@ a.tile{border-color:light-dark(color-mix(in srgb,var(--link) 70%,var(--bg)),colo
 .fn{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--pc);color:#fff!important;font-size:16px;font-weight:700;line-height:1;text-decoration:none;margin-right:9px;vertical-align:1px}.fulltext mark{background:none;color:inherit}
 @media print{.plbar,.pltabs,.plan1 .gn{display:none!important}.fulltext{font-size:12pt}}
 .pltabs a{flex:none}
+.fulltext.shown .ft,.fkey .ft{color:var(--link);font-weight:600;border-bottom:2px dotted}

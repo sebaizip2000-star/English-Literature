@@ -512,7 +512,7 @@ t look like the **innocent flower**, / But be the **serpent** under’t
 s Lady Macbeth to Macbeth: planning how to welcome Duncan
 c Lady Macbeth,Macbeth
 p Lady Macbeth teaches Macbeth to hide evil behind a kind face.
-m Contrasting images: a harmless flower and a deadly snake.
+m Simile, metaphor and contrast: he must look like a harmless flower and be a deadly snake.
 z serpent: the snake that tempted Eve, so she is tempting Macbeth in the same way.
 
 = mac-vaulting* | macbeth | Act 1 Scene 7 | ambition,guilt
@@ -584,7 +584,7 @@ t **brave Macbeth**
 s The Captain: reporting on the battle
 c Macbeth
 p Macbeth begins as a loyal hero.
-m Adjective from another soldier: we hear his good reputation before we meet him, so his fall is greater.
+m Epithet, which is a describing word attached to a name: we hear his good reputation before we meet him, so his fall is greater.
 z brave: he is praised for killing here, when he does it for his king.
 
 = mac-darkness | macbeth | Act 1 Scene 3 | magic,looks
@@ -608,7 +608,7 @@ t When you **durst do it**, then you were a **man**
 s Lady Macbeth: persuading Macbeth to go ahead
 c Lady Macbeth,Macbeth
 p She controls Macbeth by attacking his manhood.
-m Manipulation through short, simple words: she links being a man with being willing to kill.
+m Monosyllables: every word is short and blunt, and she links being a man with being willing to kill.
 z durst: dared. She makes murder sound like courage.
 
 = mac-dagger | macbeth | Act 2 Scene 1 | guilt,magic,looks
@@ -632,7 +632,7 @@ t his **golden blood**
 s Macbeth: describing Duncan’s body to the others
 c Duncan,Macbeth
 p Duncan was a precious and holy king, so killing him was a crime against God.
-m Metal imagery: gold suggests royalty and great worth.
+m Metaphor and colour imagery: gold suggests royalty and great worth.
 z golden: Macbeth says it to hide his guilt, but it is also true.
 
 = mac-foully | macbeth | Act 3 Scene 1 | looks,king,magic
@@ -656,7 +656,7 @@ t I must also **feel it as a man**
 s Macduff: told to fight his grief after his family’s murder
 c Macduff
 p Being a man means feeling things, not only fighting.
-m Contrast with Lady Macbeth’s idea of a man: Macduff gives the play a better one.
+m Structural contrast with Lady Macbeth’s idea of a man in Act 1: Macduff gives the play a better one.
 z feel: the thing that Macbeth has stopped doing.
 = ins-hive* | inspector | Act One | duty,klass
 t like **bees in a hive**
@@ -679,7 +679,7 @@ t aren’t **cheap labour**, they’re **people**
 s Sheila to her father: she has just heard why Eva was sacked
 c Sheila,Eva Smith
 p Sheila sees workers as human beings, and her father sees them as a cost.
-m Contrast between two nouns: the correction is simple, and it is Priestley’s message in one line.
+m Antithesis: “labour” is set against “people”, so Priestley’s whole message fits into one line.
 z people: a plain word that her father has forgotten.
 
 = ins-wall* | inspector | Act Two | klass,blame,young
@@ -695,7 +695,7 @@ t a girl of **that sort**
 s Mrs Birling: refusing to believe that Eva turned down stolen money
 c Mrs Birling,Eva Smith
 p Mrs Birling judges people by their class, not by what they do.
-m Dismissive phrase and irony: Eva has better morals than the woman judging her.
+m Irony: she looks down on Eva, who has better morals than the woman judging her.
 z sort: Eva is a type, not a person with a name.
 
 = ins-killed* | inspector | Act Three | blame,family,duty
@@ -703,7 +703,7 @@ t you **killed her**
 s Eric to his mother: he has found out that she turned Eva away
 c Eric,Mrs Birling
 p Mrs Birling’s cruelty has destroyed her own grandchild.
-m Direct accusation in short words: the shy son finally says what nobody else will.
+m Emotive verb in a short declarative sentence: the shy son finally says what nobody else will.
 z killed: he does not soften it, unlike the rest of his family.
 
 = ins-body* | inspector | Act Three | duty
@@ -719,7 +719,7 @@ t **fire and blood** and anguish
 s The Inspector: warning of what comes if people do not learn
 c The Inspector
 p A selfish society will end in disaster.
-m List of three joined by “and”: it sounds like a sermon about hell. An audience in 1945 would think of two world wars.
+m List of three and religious imagery: it sounds like a sermon about hell. An audience in 1945 would think of two world wars.
 z anguish: deep mental pain, not only injury.
 
 = ins-shy* | inspector | Act One, stage directions | young,looks
@@ -727,7 +727,7 @@ t **half shy**, half assertive
 s Priestley: the first description of Eric
 c Eric
 p Eric is not at ease in his own home.
-m Stage direction with a balanced phrase: he is caught between boy and man, and he is hiding something.
+m Stage direction and repetition: “half” comes twice, because he is caught between boy and man, and he is hiding something.
 z half: nothing about him is complete yet, so he can still change.
 
 = ins-superior* | inspector | Act One, stage directions | klass,power,men
@@ -751,7 +751,7 @@ t millions of **Eva Smiths**
 s The Inspector: his last speech
 c The Inspector,Eva Smith
 p Eva stands for every poor worker.
-m Plural name and a huge number: one girl’s story becomes a whole country’s.
+m Symbolism: Eva is a symbol of every poor worker, so one girl’s story becomes a whole country’s.
 z Smiths: a very common surname, also the word for ordinary workers.
 
 = ins-light | inspector | opening stage directions | looks
@@ -767,7 +767,7 @@ t a **public scandal**
 s Mr Birling: more worried by the newspapers than by Eva’s death
 c Mr Birling
 p Birling cares about his reputation, not about the girl.
-m Contrast between a private death and a public fuss: his priorities are upside down.
+m Irony: a girl has died, and what frightens him is the newspapers. His priorities are upside down.
 z public: what matters is who finds out.
 
 = ins-himself | inspector | Act One | duty,klass
@@ -783,7 +783,7 @@ t a **chain of events**
 s The Inspector: explaining why he must question all of them
 c The Inspector
 p Small acts by different people can join up to destroy someone.
-m Metaphor that also describes the structure: each act adds another link.
+m Metaphor and structure: each act adds another link, and the play takes the links one at a time.
 z chain: suggests being trapped as well as being joined.
 
 = ins-sport | inspector | Act Three | klass,men,young
@@ -791,7 +791,7 @@ t a **good sport**
 s Eric: describing Eva
 c Eric,Eva Smith
 p Even Eric used Eva without really seeing her as a person.
-m Casual slang: the light tone clashes with how badly he treated her.
+m Colloquial language: the light tone of the slang clashes with how badly he treated her.
 z sport: something you do for fun.
 = mice-loneliest* | mice | Section 1 | lonely,friend
 t the **loneliest guys** in the world
@@ -1228,7 +1228,7 @@ t the **cursed thoughts**
 s Banquo: praying for help on the night of the murder
 c Banquo
 p Banquo is tempted too, but he asks God to help him resist.
-m Religious language: he treats temptation as something evil to fight.
+m Religious imagery: he treats temptation as something evil to fight.
 z cursed: he names his thoughts as wrong. Macbeth wants to hide his.
 
 = mac-horror | macbeth | Act 2 Scene 3 | violence,king
@@ -1284,7 +1284,7 @@ t **lower costs** and **higher prices**
 s Mr Birling: his toast at the engagement dinner
 c Mr Birling,Gerald
 p Birling sees everything, even his daughter’s marriage, as business.
-m Balanced phrase: two short halves make greed sound like a neat slogan.
+m Antithesis: “lower” is set against “higher”, so greed sounds like a neat slogan.
 z lower: lower costs mean lower wages for girls like Eva.
 
 = ins-earth | inspector | Act One | klass,power
@@ -1292,7 +1292,7 @@ t **asking for the earth**
 s Mr Birling: why he refused his workers a small pay rise
 c Mr Birling,Eva Smith
 p Birling calls it greed when poor people ask for enough to live on.
-m Exaggeration: the workers only wanted a little more money each week.
+m Hyperbole: the workers only wanted a little more money each week, and he makes it sound like greed.
 z earth: the Inspector uses the word again, and says that asking for the earth is better than taking it.
 
 = ins-noblame | inspector | Act Two | blame,duty
@@ -1300,7 +1300,7 @@ t I accept **no blame**
 s Mrs Birling: after she admits that she turned Eva away
 c Mrs Birling
 p Mrs Birling refuses to see that she has done wrong.
-m Short, flat statement: she closes the subject as if she were in charge.
+m Short declarative sentence: she closes the subject as if she were in charge.
 z no: there is no doubt in it at all, so her fall is greater when she learns about the baby.
 
 = ins-father | inspector | Act Two | blame,family,duty
@@ -1316,7 +1316,7 @@ t **gross impertinence**
 s Mrs Birling: why she disliked Eva, who had used the name Birling
 c Mrs Birling,Eva Smith
 p She cares more about good manners than about a starving girl.
-m Formal, pompous vocabulary: she hides cruelty behind polite words.
+m Formal register: she hides cruelty behind polite, pompous words.
 z gross: disgusting. She uses it about a name, and not about a death.
 
 = ins-onlyboy | inspector | Act Two | family,young,looks
@@ -1356,7 +1356,7 @@ t I **did what I did**
 s Eric: when the others decide that the Inspector was a fake
 c Eric
 p Eric knows that his guilt is real, even if the Inspector was not.
-m Repetition of plain words: he makes no excuses.
+m Repetition: he says the plain verb “did” twice, and makes no excuses.
 z did: a fact that cannot be changed. His father only worries about what people know.
 
 = ins-ashamed | inspector | Act Three | young,family,blame
@@ -1372,7 +1372,7 @@ t not the kind of father a chap **could go to**
 s Eric to Mr Birling: why he never asked for help
 c Eric,Mr Birling
 p Birling has failed as a father.
-m Plain, colloquial speech: for once Eric tells his father the truth.
+m Colloquial language: “chap” is plain and ordinary, and for once Eric tells his father the truth.
 z could: he wanted help, and it was not possible to ask.
 
 = ins-nasty | inspector | Act Three | violence,men,blame
@@ -1396,7 +1396,7 @@ t **intensely** grateful
 s Gerald: describing how Daisy Renton felt about him
 c Gerald,Eva Smith
 p Eva had so little that basic kindness seemed enormous.
-m Strong adverb: the feeling is out of proportion, which shows how badly everyone else treated her.
+m Intensifier: “intensely” makes the feeling seem out of proportion, which shows how badly everyone else treated her.
 z grateful: you are grateful to somebody above you. It was never an equal relationship.
 
 = ins-rope | inspector | Act Two | looks,blame,young
@@ -1412,7 +1412,7 @@ t a **burnt-out inside** on a slab
 s The Inspector: describing Eva’s body
 c The Inspector,Eva Smith
 p Eva’s death is real and horrible, and the family must face it.
-m Shocking imagery: it breaks into the comfortable dining room.
+m Graphic imagery: it breaks into the comfortable dining room.
 z slab: a cold, hard surface for a body. She is treated as an object even in death.
 
 = ins-amused | inspector | Act Three | young,blame
@@ -1436,7 +1436,7 @@ t **desperately** hard up
 s Gerald: describing Eva when he met her
 c Gerald,Eva Smith
 p Poverty leaves Eva with no real choices.
-m Strong adverb beside casual slang: Gerald is uncomfortable about how serious it was.
+m Intensifier and colloquial language: “desperately” is serious and “hard up” is casual, so Gerald sounds uncomfortable.
 z desperately: without hope. She accepts his help because she is hungry.
 
 = ins-pretty | inspector | Act Two | men,love
@@ -1459,14 +1459,14 @@ t so she **had to go**
 s Mr Birling: on sacking Eva
 c Mr Birling,Eva Smith
 p Birling sacks a good worker because she dared to speak up.
-m Simple, final phrasing: he makes his own choice sound like a rule that nobody could change.
+m Euphemism: “had to go” hides the word “sacked”, and makes his own choice sound like a rule that nobody could change.
 z had: nobody forced him to do it. He is hiding behind the word.
 = ins-accept | inspector | Act One | blame,duty
 t I can’t **accept any responsibility**
 s Mr Birling: to the Inspector
 c Mr Birling
 p Birling denies his guilt before he has even thought about it.
-m Formal, legal tone: he talks like a company answering a complaint.
+m Formal register: he talks like a company answering a complaint.
 z any: he will not take even a small share, although he began the whole chain.
 = ins-thousands | inspector | Act Three | blame,klass
 t I’d give **thousands**
@@ -1487,14 +1487,14 @@ t **deserving** cases
 s Mrs Birling: about her charity
 c Mrs Birling,Eva Smith
 p Help for the poor depends on whether rich people approve of them.
-m Judgemental adjective: she sounds like a judge, and the poor are on trial.
+m Irony and a judgemental adjective: she runs a charity and sounds like a judge, as if the poor were on trial.
 z cases: files on a desk, and not women who are hungry.
 = ins-door | inspector | Act Two | klass,blame
 t you **slammed the door** in her face
 s The Inspector: to Mrs Birling
 c Mrs Birling,The Inspector,Eva Smith
 p Mrs Birling was Eva’s last hope, and she refused her.
-m Violent metaphor: a polite committee meeting is shown to be an act of cruelty.
+m Metaphor and a violent verb: a polite committee meeting is shown to be an act of cruelty.
 z slammed: it was done with force. She enjoyed having the power to say no.
 = ins-givein | inspector | Act Three | blame,repute
 t the only one who **didn’t give in** to him
@@ -1508,49 +1508,49 @@ t isn’t it a **beauty**?
 s Sheila: showing her mother the ring
 c Sheila,Gerald
 p At first Sheila’s whole world is made of expensive, pretty things.
-m Excited, childish tone: she says it to her “mummy”, like a little girl with a toy.
+m Rhetorical question and childish tone: she only wants to be admired, like a little girl with a toy.
 z beauty: she judges by how things look. Later, a girl’s beauty makes her cruel.
 = ins-temper | inspector | Act One | klass,blame
 t I was in a **furious temper**
 s Sheila: about the day at Milwards
 c Sheila,Eva Smith
 p A rich girl’s bad mood was enough to ruin a poor girl’s life.
-m Strong adjective: the anger is enormous and the reason is tiny.
+m Emotive adjective and contrast: the anger is enormous and the reason is tiny.
 z temper: a word for a spoilt child. Nobody had ever told her no.
 = ins-power | inspector | Act One | power,klass
 t you used the **power you had**
 s The Inspector: to Sheila
 c Sheila,The Inspector,Eva Smith
 p Money gives Sheila power over working people, even when she does not notice it.
-m Direct address: he makes her look at what she did, without raising his voice.
+m Direct address and repetition: he says “you” twice, and makes her look at what she did, without raising his voice.
 z power: a serious word for shopping. He shows her that spending money is never harmless.
 = ins-respons | inspector | Act One | blame,duty
 t So I’m **really responsible**?
 s Sheila: to the Inspector
 c Sheila
 p Sheila says the word that her father refuses to say.
-m Structure: her father has just refused any responsibility, so the two reactions are side by side.
+m Juxtaposition, which is part of the structure: her father has just refused any responsibility, so the two reactions are side by side.
 z responsible: the key word of the play, and she is the first of the family to use it about herself.
 = ins-fault | inspector | Act One | blame,young
 t It was **my own fault**
 s Sheila: about Eva’s dismissal
 c Sheila
 p Sheila blames herself, and she does not look for an excuse.
-m Short, honest sentence: compare it with her parents’ long explanations.
+m Short declarative sentence: it is honest, and it contrasts with her parents’ long explanations.
 z own: she takes all of it. Nobody else is offered a share.
 = ins-frightens | inspector | Act Three | young,duty
 t it **frightens me** the way you talk
 s Sheila: to her parents
 c Sheila
 p Sheila now sees that the danger is her parents’ attitude, and not the Inspector.
-m Reversal: in Act One she admired this family, and now it alarms her.
+m Structural contrast: in Act One she admired this family, and now it alarms her.
 z frightens: people who will not learn will do the same thing again.
 = ins-think | inspector | Act Three | young,love
 t It’s too soon. **I must think.**
 s Sheila: when Gerald offers the ring again
 c Sheila,Gerald
 p Sheila can no longer go back to being told what to do.
-m Short sentences and a pause: she refuses the easy ending that the family want.
+m Short sentences and a structural echo: the ring comes back from Act One, and this time she will not take it.
 z think: in Act One she only wanted to be admired. Now she uses her own mind.
 = ins-animal | inspector | Act Three | klass,men,violence
 t as if she was **an animal**, a thing
@@ -1564,98 +1564,98 @@ t that’s the **hellish thing**
 s Eric: on not remembering what he did
 c Eric
 p Eric is horrified by himself, and not by being found out.
-m Strong adjective and broken speech: he can hardly finish his sentences.
+m Religious imagery and broken syntax: he is so ashamed that he can hardly finish his sentences.
 z hellish: he feels that he belongs in hell, so his conscience works better than his parents’.
 = ins-helped | inspector | Act Three | blame,duty
 t we all **helped to kill her**
 s Eric: to the whole family
 c Eric,Eva Smith
 p Eric makes the whole family share the guilt, including himself.
-m Echo: he repeats the Inspector’s accusation after the Inspector has gone.
+m Repetition: he echoes the Inspector’s accusation after the Inspector has gone.
 z all: he will not let anybody escape, and he does not leave himself out.
 = ins-ourinsp | inspector | Act Three | duty,young
 t He was **our police inspector** all right
 s Eric: when the others call him a fake
 c Eric,The Inspector
 p Eric understands that the lesson is true, whoever taught it.
-m Contrast with his parents, who spend the same scene checking the man’s identity.
+m Possessive pronoun and contrast: Eric accepts him as “our” inspector, while his parents try to prove that he was a fake.
 z our: he came for them, and Eric accepts it.
 = ins-wellbred | inspector | Act One, stage directions | klass,looks
 t the easy **well-bred** young man-about-town
 s Priestley’s first description of Gerald
 c Gerald
 p Gerald has the confidence that comes from being born at the top.
-m Stage direction: each word sounds pleasant, so we are fooled by him as well.
+m Stage direction and irony: each word sounds pleasant, so we are fooled by him as well.
 z easy: life has always been easy for him, and so has getting away with things.
 = ins-citizens | inspector | Act One | klass,repute
 t **respectable citizens** and not criminals
 s Gerald: to the Inspector
 c Gerald
 p Gerald believes that rich people cannot be guilty.
-m Contrast between two groups: the play goes on to prove that they can be the same people.
+m Antithesis and irony: he sets two groups against each other, and the play goes on to prove that they can be the same people.
 z respectable: it is about how you look to others, and not about what you do.
 = ins-felt | inspector | Act Two | love,men
 t I **didn’t feel** about her as she felt about me
 s Gerald: about Daisy Renton
 c Gerald,Eva Smith
 p Gerald knew that Eva loved him, and he let it carry on.
-m Careful, balanced sentence: he admits it politely, and avoids the word “used”.
+m Parallelism: the balanced sentence sounds polite, and it lets him avoid the word “used”.
 z feel: she gave him real love. He gave her somewhere to stay.
 = ins-suicide | inspector | Act One | blame,repute
 t I don’t come into **this suicide business**
 s Gerald: to Sheila
 c Gerald
 p Gerald’s first thought is to protect himself.
-m Dismissive noun: a death is only a piece of “business” that might cause trouble.
+m Dismissive tone: the noun “business” makes a death sound like something that might only cause trouble.
 z business: he talks about her exactly as Mr Birling does.
 = ins-properly | inspector | Act Two | blame,loss
 t taken it in **properly**
 s Gerald: realising that she is dead
 c Gerald
 p For a moment Gerald’s grief is real.
-m Interrupted speech: his smooth manner breaks for the first time.
+m Broken syntax: he keeps stopping and starting, and his smooth manner breaks for the first time.
 z properly: it has taken him this long. He heard the news much earlier.
 = ins-whatgirl | inspector | Act Three | blame,klass
 t **What girl?**
 s Gerald: to Eric, near the end
 c Gerald,Eva Smith
 p Gerald argues Eva out of existence so that he can feel innocent.
-m Two-word question: he is pleased with his own cleverness.
+m Rhetorical question: he does not want an answer, because he is pleased with his own cleverness.
 z girl: he kept her for a whole summer, and now she is only part of an argument.
 = ins-else | inspector | Act One | klass,power
 t You **couldn’t have done** anything else
 s Gerald: to Mr Birling, about sacking Eva
 c Gerald,Mr Birling
 p Gerald agrees with Mr Birling’s values from the beginning.
-m Certain tone: he supports an employer without asking one question about the girl.
+m Declarative sentence and certain tone: he supports an employer without asking one question about the girl.
 z else: he cannot imagine another way to treat workers, and that is the problem.
 = ins-massive | inspector | Act One, stage directions | power,looks
 t **massiveness**, solidity and **purposefulness**
 s Priestley’s first description of the Inspector
 c The Inspector
 p The Inspector has a moral strength that money cannot buy.
-m Three abstract nouns: he is described as a force more than as a man.
+m Stage direction and a list of three: the abstract nouns describe a force more than a man.
 z solidity: the Birlings’ world is about to fall apart, and he is the only solid thing in it.
 = ins-takeit | inspector | Act One | klass,duty
 t better to **ask for the earth** than to **take it**
 s The Inspector: to Mr Birling
 c The Inspector,Mr Birling
 p The real thieves are the rich, and not the workers who want more pay.
-m Reversal: he turns Birling’s own phrase against him.
+m Antithesis: “ask” is set against “take”, and he turns Birling’s own phrase against him.
 z take: a word for stealing, said calmly to a man who thinks that he is respectable.
 = ins-privileges | inspector | Act Two | duty,klass
 t **responsibilities** as well as **privileges**
 s The Inspector: to Mr Birling
 c The Inspector,Mr Birling
 p Power is only acceptable if it is used to look after people.
-m Balanced phrase: he puts the word that Birling forgets before the word that he enjoys.
+m Juxtaposition: he puts the word that Birling forgets before the word that he enjoys.
 z responsibilities: it comes first in the line, because it should come first in life.
 = ins-pennies | inspector | Act One | klass,suffer
 t **counting their pennies**
 s The Inspector: about girls like Eva
 c The Inspector,Eva Smith
 p Thousands of women lived one wage away from starving.
-m Everyday detail: one small picture of poverty inside a room full of champagne glasses.
+m Symbolism and contrast: the pennies stand for poverty, inside a room full of champagne glasses.
 z pennies: Mr Birling measures money in thousands, and they measure it in pennies.
 = ins-share | inspector | Act Two | blame,duty
 t we’ll have to **share our guilt**
@@ -1669,14 +1669,14 @@ t **each of you** helped to kill her
 s The Inspector: before he leaves
 c The Inspector,Eva Smith
 p No single person killed Eva, and nobody in the room is innocent.
-m Direct accusation: it is the verdict at the end of the trial.
+m Direct address: it sounds like the verdict at the end of a trial.
 z each: he separates them, so that nobody can hide behind the others.
 = ins-kid | inspector | Act Three | klass,young
 t she treated me as if I were **a kid**
 s Eric: about Eva
 c Eva Smith,Eric
 p Eva behaves like the adult, and the rich man behaves like a child.
-m Role reversal: the person with no power is the one who shows responsibility.
+m Simile and role reversal: the person with no power is the one who shows responsibility.
 z kid: he has money, schooling and age on his side, and she still has to look after him.
 = mice-quick | mice | Section 1 | power
 t **small and quick**
@@ -1905,7 +1905,7 @@ t give to the **edge o’ the sword**
 s Macbeth: planning the attack on Macduff’s family
 c Macbeth,Macduff
 p Macbeth now kills children who are no danger to him.
-m Casual, practical language: it sounds like an order to a servant, and not like a crime.
+m Euphemism and casual tone: he avoids the word “murder”, so it sounds like an order to a servant.
 z sword: in Act 1 it defended Scotland. Now it kills a mother and her babies.
 = mac-spirits | macbeth | Act 1 Scene 5 | magic,ambition,men
 t **pour my spirits** in thine ear
@@ -1968,7 +1968,7 @@ t palter with us in a **double sense**
 s Macbeth: to Macduff, before he dies
 c The Witches,Macbeth
 p Macbeth was destroyed by words that were true and false at once.
-m Language about language: he finally understands how the Witches’ riddles worked.
+m Irony: he understands how the Witches’ riddles worked only when it is too late.
 z double: it echoes the spell “Double, double”, so the trick was there from the beginning.
 = mac-confusion | macbeth | Act 3 Scene 5 | magic,power
 t **draw him on** to his confusion
@@ -1989,7 +1989,7 @@ t **allegiance clear**
 s Banquo: to Macbeth, just before the murder
 c Banquo
 p Banquo will not do anything that stains his loyalty.
-m Contrast: he says it to the man who is about to murder the king.
+m Dramatic irony: he says it to the man who is about to murder the king.
 z clear: clean. Macbeth’s hands will be covered in blood within the hour.
 = mac-fly | macbeth | Act 3 Scene 3 | family,violence
 t **Fly**, good Fleance
@@ -2031,7 +2031,7 @@ t Most **sacrilegious murder**
 s Macduff: telling the others
 c Macduff,Duncan
 p Macduff sees at once that this is worse than an ordinary murder.
-m Religious adjective: he judges the crime by God’s law.
+m Religious imagery: he judges the crime by God’s law.
 z sacrilegious: an attack on something holy.
 = mac-tyrant | macbeth | Act 4 Scene 3 | king,power
 t an **untitled tyrant**
@@ -2066,7 +2066,7 @@ t **The time is free**
 s Macduff: to Malcolm, holding Macbeth’s head
 c Macduff,Malcolm
 p Macbeth’s death frees the whole country.
-m Short, calm statement: after so much noise and blood, there is peace.
+m Short declarative sentence: after so much noise and blood, there is peace.
 z free: Scotland was a prison under Macbeth, and time can move forward again.
 = mac-seat | macbeth | Act 1 Scene 6 | looks,king
 t This castle hath a **pleasant seat**
@@ -2080,7 +2080,7 @@ t the mind’s construction **in the face**
 s Duncan: about the traitor Cawdor
 c Duncan
 p Duncan knows that faces can lie, and he is still deceived by the next one.
-m Irony and timing: Macbeth walks in just after he has said it.
+m Dramatic irony and timing: Macbeth walks in just after he has said it.
 z face: nobody can read a mind from a face, and that is how evil gets in.
 = mac-owl | macbeth | Act 2 Scene 4 | nature,king,violence
 t by a **mousing owl** hawk’d at and **kill’d**
@@ -2101,7 +2101,7 @@ t by the **grace of Grace**
 s Malcolm: in the last speech of the play
 c Malcolm
 p Malcolm’s power comes from God, and not from murder.
-m Repetition: he gives the credit to God twice in one short phrase.
+m Repetition and religious language: he gives the credit to God twice in one short phrase.
 z grace: God’s blessing, which Macbeth lost when he could not say “Amen”.
 = mice-future | mice | Section 1 | friend,dream
 t We **got a future**
