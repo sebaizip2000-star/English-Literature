@@ -124,7 +124,7 @@ Give your opinion in the first line. Include **one paragraph for the other side*
 ## revise | How to revise this
 # A plan that works for quotes
 Reading a quote again and again feels useful, but it fades quickly. **Trying to remember it** is what makes it stay, even if you get it wrong.
-1. **Meet four** new quotes in the [quote gym](#gym).
+1. Choose **one essay** in the [quote gym](#gym), and meet the quotes of its first paragraph.
 2. Go through the round: gaps, first letters and then from memory.
 3. Come back when the site says that they are **due**. It is a few minutes a day.
 4. **Use** each one in a sentence of your own.
@@ -132,7 +132,7 @@ Reading a quote again and again feels useful, but it fades quickly. **Trying to 
 @steps If you do not have long <<
 1 Events | The story of each text. No quote helps if you do not know when it happens.
 2 Characters | Every character answers the same four questions. Learn them from [the map](#plans), one paragraph at a time.
-3 Quotes | The [gym](#gym) teaches the “Use first” quote of every paragraph before the others.
+3 Quotes | Drill one essay at a time in the [gym](#gym), and add another when you know it.
 4 Themes | They are made from the same paragraphs, so this step is quick.
 5 Poem pairs | One page for [each pair](#pairs), always with the same four points.
 6 Timed answers | One full essay for each question type.
