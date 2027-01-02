@@ -98,7 +98,7 @@ function questions(app){ const R=[]; for(const p of all(book)) for(const l of p.
  $('#qf').oninput=e=>{const v=e.target.value.trim().toLowerCase();let n=0;$$('.qlist article').forEach(a=>{a.hidden=!a.textContent.toLowerCase().includes(v);if(!a.hidden)n++;});$('#qn').textContent=n?'':'Nothing matches that word. Try a shorter one.';}; }
 
 // ---- The frame round every page of one essay
-const TABS=[['','Whole essay'],['intro','Introduction'],['1','Paragraph 1'],['2','Paragraph 2'],['3','Paragraph 3'],['4','Paragraph 4'],['test','Test']];
+const TABS=[['','Whole essay'],['full','Written in full'],['intro','Introduction'],['1','Paragraph 1'],['2','Paragraph 2'],['3','Paragraph 3'],['4','Paragraph 4'],['test','Test']];
 function frame(app,p,at,body){ const back=p.kind==='c'?p.who:'Four paragraphs that you already know, with new first sentences.';
  app.innerHTML=`<div class="band topic"><div><p class="crumb"><a href="#plans-${p.book}">${BOOKS[p.book][0]}</a> · ${p.kind==='c'?'Character':'Theme'}</p><h1>${p.name}</h1><p>${back}</p></div></div><nav class="pltabs" aria-label="Parts of this essay"><div>${TABS.map(([k,t])=>`<a href="#${url(p)}${k?'-'+k:''}"${k===at?' aria-current="page"':''}>${t.replace('Paragraph ','<span class="lg">Paragraph </span>')}${k>0&&learnt(p.paras[k-1])?'<i aria-label="learnt"> ✓</i>':''}</a>`).join('')}</div></nav><div class="wrap plan1">${body}</div>`; }
 const order=p=>TABS.map(t=>t[0]), nextTab=(p,at)=>{const i=order().indexOf(at)+1;return i<TABS.length?`<a class="golink" href="#${url(p)}-${TABS[i][0]}">Next: ${TABS[i][1]}</a>`:'';};
@@ -119,6 +119,16 @@ function whole(app,p){ const theme=p.kind==='t', w=p.paras.find(x=>x.W);
  <section class="wout"><h2>Past questions this answers</h2><ul>${p.L.map(l=>`<li>${l}</li>`).join('')}</ul><p>If the question is worded differently, put its words into the first sentence of every paragraph. <a href="#plans-${p.book}-questions">See every question</a></p></section>
  <section class="wout"><h2>Background notes</h2><p>${p.N.map(id=>`<a href="#${id}-learn">${SPEC.flatMap(s=>s.subs).find(s=>s.id===id).name}</a>`).join(' · ')}</p></section></div><p class="ctl">${nextTab(p,'')}</p>`);
  press('#plv',b=>{view=b.dataset.v;const y=scrollY;whole(app,p);scrollTo(0,y);}); if(view==='test') hide('.pq .qw,.pq li,.ctx p,.arg .ans,.ph h2'); }
+
+// ---- The whole essay written out: the introduction, the four W paragraphs and the last sentence. The sentence after the point is the context (Mice and Macbeth).
+let key=true;
+function written(app,p){ const quote=t=>t.replace(/“[^”]+”/g,q=>q.split(' ').length>1||p.paras.some(x=>x.quotes.some(u=>u.e.plain.toLowerCase().includes(q.slice(1,-1).toLowerCase())&&!u.e.plain.includes(' ')))?`<b class="fq">${q}</b>`:q), A=inline(p.A), Z=inline(p.Z);
+ const body=x=>{ let rest=x.w.slice(x.point.length).trim(), c=''; if(x.ctx){ const S=rest.match(/^(?:The American Dream was[^.]*\. )?[^.]*\.(?= )/); c=S[0]; rest=rest.slice(c.length).trim(); } return `<span class="fp">${inline(x.point)}</span> ${c?`<span class="fc">${quote(inline(c))}</span> `:''}${quote(inline(rest))}`; };
+ const text=[introOf(p.book,p.slot),A,...p.paras.map(x=>x.w),Z].join(' ').replace(/<[^>]+>/g,''), n=Math.round(text.split(/\s+/).length/50)*50;
+ frame(app,p,'full',`<p class="stem">${inline(p.q)}</p><div class="plbar"><button id="wkey">${key?'Hide the colours':'Show the parts in colour'}</button>${key?`<span class="fkey full"><span class="fp">Point</span>${p.paras[0].ctx?' <span class="fc">Context</span>':''} <b class="fq">“Quote”</b> Analysis</span>`:''}</div>
+ <article class="fulltext${key?' shown':''}"><p>${introOf(p.book,p.slot).replace(/<\/?mark>/g,'')} ${A}</p>${p.paras.map((x,i)=>`<p><a class="fn pn${i+1}" href="#${url(p)}-${i+1}" aria-label="Paragraph ${i+1}">${i+1}</a>${body(x)}</p>`).join('')}<p>${Z}</p></article>
+ <p class="gn">This is about ${n} words, so it is a full answer and not a minimum. You have 45 minutes. If you run short of time, write about the “Use first” quote and one other in each paragraph. Learn the points and the quotes, and not this whole page by heart.</p><p class="ctl">${nextTab(p,'full')}<a class="golink" href="#gym-order-${p.key.replace('/','-')}">Fill the essay in, in order</a></p>`);
+ $('#wkey').onclick=()=>{key=!key;const y=scrollY;written(app,p);scrollTo(0,y);$('#wkey').focus({preventScroll:true});}; }
 
 // ---- The introduction: the same for every essay on a book, apart from one phrase
 function intro(app,p){ let pick=p||all(book)[0], lvl=0; const b=pick.book;
@@ -160,7 +170,7 @@ function context(app){ app.innerHTML=`<div class="band topic"><div><p class="cru
 
 return {hide,facts,story:b=>STORY[b],ps,uses,blocks,books,learnt,countL,total,quotesOf,best,all,for:id=>Object.values(ps).filter(p=>p.N.includes(id)),url,
  pages:()=>[...books.flatMap(b=>['plans-'+b,`plans-${b}-intro`,`plans-${b}-questions`,`plans-${b}-themes`,...(CONTEXT[b]?[`plans-${b}-context`]:[])]),...Object.values(ps).flatMap(p=>TABS.map(([k])=>url(p)+(k?'-'+k:'')))],
- name:h=>{const m=h.match(/^plans-(mice|inspector|macbeth)-(.+?)(?:-(intro|test|[1-4]))?$/), p=m&&ps[m[1]+'/'+m[2]];return p?p.name:BOOKS[h.split('-')[1]]?.[0]||'Essay plans';},
+ name:h=>{const m=h.match(/^plans-(mice|inspector|macbeth)-(.+?)(?:-(full|intro|test|[1-4]))?$/), p=m&&ps[m[1]+'/'+m[2]];return p?p.name:BOOKS[h.split('-')[1]]?.[0]||'Essay plans';},
  draw(app,h){ const m=h.match(/^plans-(mice|inspector|macbeth)(?:-(.+))?$/); if(m) book=m[1]; app.dataset.sec=sec[book]; const r=m?.[2]; if(!r) return home(app); if(r==='themes'){ home(app); return $('#map2').scrollIntoView(); } if(r==='intro') return intro(app); if(r==='questions') return questions(app); if(r==='context'&&CONTEXT[book]) return context(app);
-  const t=r.match(/^(.+?)-(intro|test|[1-4])$/), p=ps[book+'/'+(t?t[1]:r)]; if(!p) return home(app); const k=t?t[2]:''; k===''?whole(app,p):k==='intro'?intro(app,p):k==='test'?test(app,p):paragraph(app,p,k-1); }};
+  const t=r.match(/^(.+?)-(full|intro|test|[1-4])$/), p=ps[book+'/'+(t?t[1]:r)]; if(!p) return home(app); const k=t?t[2]:''; k===''?whole(app,p):k==='full'?written(app,p):k==='intro'?intro(app,p):k==='test'?test(app,p):paragraph(app,p,k-1); }};
 })();
